@@ -1,29 +1,29 @@
 {
-  "week_start": "2026-11-22T00:52:19.892Z",
-  "week_end": "2026-11-29T00:52:19.892Z",
-  "total_plays": 118,
+  "week_start": "2026-11-22T12:44:22.549Z",
+  "week_end": "2026-11-29T12:44:22.549Z",
+  "total_plays": 127,
   "top_track": {
     "name": "Club classics featuring bb trickz",
     "artists": [
       "Charli xcx",
       "Bb trickz"
     ],
-    "play_count": 15,
+    "play_count": 16,
     "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 43
+      "count": 52
     },
     {
       "name": "Bb trickz",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Teriyaki Boyz",
       "count": 13
     }
   ],
-  "updated_at": "2026-11-29T00:52:19.893Z"
+  "updated_at": "2026-11-29T12:44:22.550Z"
 }
