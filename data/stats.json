@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-11-22T12:44:22.549Z",
-  "week_end": "2026-11-29T12:44:22.549Z",
-  "total_plays": 127,
+  "week_start": "2026-11-22T22:19:14.113Z",
+  "week_end": "2026-11-29T22:19:14.113Z",
+  "total_plays": 138,
   "top_track": {
     "name": "Club classics featuring bb trickz",
     "artists": [
@@ -25,5 +25,5 @@
       "count": 13
     }
   ],
-  "updated_at": "2026-11-29T12:44:22.550Z"
+  "updated_at": "2026-11-29T22:19:14.114Z"
 }

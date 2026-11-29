@@ -1,257 +1,5 @@
 [
   {
-    "played_at": "2026-10-25T18:18:53.793Z",
-    "track_id": "1GnOfC2wWHGiui18OH0Mig",
-    "track_name": "Waschesalon",
-    "artists": [
-      "Rebecca Black"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2730de2fb7fcc6d57fb60f58b9a"
-  },
-  {
-    "played_at": "2026-10-25T18:21:43.901Z",
-    "track_id": "4HQMNDSYtXgZvsCHIsuWTS",
-    "track_name": "Persona",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-10-25T19:09:02.663Z",
-    "track_id": "4EoJ151oQ5jY48z4RhSE96",
-    "track_name": "the cure",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a"
-  },
-  {
-    "played_at": "2026-10-25T19:14:29.625Z",
-    "track_id": "4XYCWx98N3h7Y4FtDFmpd5",
-    "track_name": "purple",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
-  },
-  {
-    "played_at": "2026-10-25T19:27:09.334Z",
-    "track_id": "4XYCWx98N3h7Y4FtDFmpd5",
-    "track_name": "purple",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
-  },
-  {
-    "played_at": "2026-10-25T19:40:36.246Z",
-    "track_id": "0e4u0sFRGxHL4U2iFBrUvZ",
-    "track_name": "cigarette smoke",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
-  },
-  {
-    "played_at": "2026-10-25T19:56:03.587Z",
-    "track_id": "4EoJ151oQ5jY48z4RhSE96",
-    "track_name": "the cure",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a"
-  },
-  {
-    "played_at": "2026-10-25T20:04:25.805Z",
-    "track_id": "2RdEC8Ff83WkX7kDVCHseE",
-    "track_name": "party 4 u",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735b8ef3c9b30d307df5245bfa"
-  },
-  {
-    "played_at": "2026-10-25T20:12:00.409Z",
-    "track_id": "7D0RhFcb3CrfPuTJ0obrod",
-    "track_name": "Sparks",
-    "artists": [
-      "Coldplay"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2739164bafe9aaa168d93f4816a"
-  },
-  {
-    "played_at": "2026-10-25T20:16:59.774Z",
-    "track_id": "4RVwu0g32PAqgUiJoXsdF8",
-    "track_name": "Happier Than Ever",
-    "artists": [
-      "Billie Eilish"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2732a038d3bf875d23e4aeaa84e"
-  },
-  {
-    "played_at": "2026-10-25T20:19:50.111Z",
-    "track_id": "3XCveEutwTaDiekRkkfdp9",
-    "track_name": "Liquid Smooth",
-    "artists": [
-      "Mitski"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27318bbdba0da26e4ae050fb1b8"
-  },
-  {
-    "played_at": "2026-10-25T20:22:52.910Z",
-    "track_id": "0WiMJIxYYEex2AqhRqzV3u",
-    "track_name": "For the First Time",
-    "artists": [
-      "Mac DeMarco"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733f7561fb0914fb1f5f101f0a"
-  },
-  {
-    "played_at": "2026-10-25T20:28:04.525Z",
-    "track_id": "3QaPy1KgI7nu9FJEQUgn6h",
-    "track_name": "WILDFLOWER",
-    "artists": [
-      "Billie Eilish"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62"
-  },
-  {
-    "played_at": "2026-10-25T20:43:31.927Z",
-    "track_id": "4oy98QoABnGKpvapDkI525",
-    "track_name": "Turning Tables",
-    "artists": [
-      "Adele"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f"
-  },
-  {
-    "played_at": "2026-10-25T20:53:26.405Z",
-    "track_id": "6zEg4KEgz6RGhCPmDKplYf",
-    "track_name": "Too Little, Too Late",
-    "artists": [
-      "Laufey"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738f68f6e65c1cfd36bb21561c"
-  },
-  {
-    "played_at": "2026-10-25T21:03:21.519Z",
-    "track_id": "0HEzuLLojblUOaUSdmJ9gl",
-    "track_name": "Did you know that there's a tunnel under Ocean Blvd",
-    "artists": [
-      "Lana Del Rey"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27359ae8cf65d498afdd5585634"
-  },
-  {
-    "played_at": "2026-10-25T21:09:10.803Z",
-    "track_id": "3BucMqBqIR5Aw7MrUkF00y",
-    "track_name": "Ain't No Way",
-    "artists": [
-      "Aretha Franklin"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733443b2f12a45d9a05b0d7c33"
-  },
-  {
-    "played_at": "2026-10-25T21:13:25.747Z",
-    "track_id": "3BucMqBqIR5Aw7MrUkF00y",
-    "track_name": "Ain't No Way",
-    "artists": [
-      "Aretha Franklin"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733443b2f12a45d9a05b0d7c33"
-  },
-  {
-    "played_at": "2026-10-25T21:21:01.629Z",
-    "track_id": "5Fdj0DtH4ZhymltyN5xEv2",
-    "track_name": "Camera",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-10-25T21:31:27.219Z",
-    "track_id": "2eHj0klWkwRQuIrNlPpCPa",
-    "track_name": "I'm Every Woman",
-    "artists": [
-      "Whitney Houston"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273456c0b5d0316a80dc600802e"
-  },
-  {
-    "played_at": "2026-10-25T21:39:50.773Z",
-    "track_id": "1KFVosfWWb6oic6sTx6Lxo",
-    "track_name": "Rock Music",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-10-25T21:42:17.300Z",
-    "track_id": "1KFVosfWWb6oic6sTx6Lxo",
-    "track_name": "Rock Music",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-10-25T21:44:12.898Z",
-    "track_id": "1KFVosfWWb6oic6sTx6Lxo",
-    "track_name": "Rock Music",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-10-25T21:46:08.504Z",
-    "track_id": "1KFVosfWWb6oic6sTx6Lxo",
-    "track_name": "Rock Music",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-10-25T21:48:04.101Z",
-    "track_id": "1KFVosfWWb6oic6sTx6Lxo",
-    "track_name": "Rock Music",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-10-25T21:56:15.345Z",
-    "track_id": "63y6xWR4gXz7bnUGOk8iI6",
-    "track_name": "Into You",
-    "artists": [
-      "Ariana Grande"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273628d506d5bddb09099db242c"
-  },
-  {
-    "played_at": "2026-10-25T21:58:59.311Z",
-    "track_id": "7h1OtABVvKN9Okr6KfjMoX",
-    "track_name": "Missed Connections",
-    "artists": [
-      "Chase Icon"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27336f251a396493bf87d2e01b8"
-  },
-  {
-    "played_at": "2026-10-25T22:02:05.715Z",
-    "track_id": "486YUqcmF9IWPkreU0THcQ",
-    "track_name": "MY ROSE",
-    "artists": [
-      "Beyoncé"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273208e593c3565dae1295b5a26"
-  },
-  {
     "played_at": "2026-10-25T22:24:53.421Z",
     "track_id": "0UHB9METy4VCXNgkcGqHqS",
     "track_name": "Kiss It Better",
@@ -7646,5 +7394,169 @@
       "Bb trickz"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
+  },
+  {
+    "played_at": "2026-11-29T20:41:19.348Z",
+    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
+    "track_name": "Dying for You",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+  },
+  {
+    "played_at": "2026-11-29T20:46:11.048Z",
+    "track_id": "6ArVJSQ1sFiER2g0OtgU27",
+    "track_name": "Disco Stick",
+    "artists": [
+      "Dj Tameil"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273fc326db1a96863e632c33628"
+  },
+  {
+    "played_at": "2026-11-29T20:53:06.656Z",
+    "track_id": "1GnOfC2wWHGiui18OH0Mig",
+    "track_name": "Waschesalon",
+    "artists": [
+      "Rebecca Black"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2730de2fb7fcc6d57fb60f58b9a"
+  },
+  {
+    "played_at": "2026-11-29T20:54:26.706Z",
+    "track_id": "5JZnjM9ijpit0d5zjT8MM7",
+    "track_name": "Satisfaction",
+    "artists": [
+      "Benny Benassi",
+      "The Biz"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273209d819070f60c3daa45cd6b"
+  },
+  {
+    "played_at": "2026-11-29T20:56:21.935Z",
+    "track_id": "0IsIY8pfu1yaGkPUD7pkDx",
+    "track_name": "Guess featuring billie eilish",
+    "artists": [
+      "Charli xcx",
+      "Billie Eilish"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
+  },
+  {
+    "played_at": "2026-11-29T20:57:21.044Z",
+    "track_id": "0BBmhTKDbkCoDt68VgZ0jj",
+    "track_name": "Women Respond to Bass",
+    "artists": [
+      "Sextile"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27369920ea45c4829ef58bdaa6a"
+  },
+  {
+    "played_at": "2026-11-29T20:59:04.770Z",
+    "track_id": "3NxXZVLBdHsNMOaTvBaF3b",
+    "track_name": "Hootie Frutti",
+    "artists": [
+      "KATSEYE"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273afd4b9af9abd97c746ba6d74"
+  },
+  {
+    "played_at": "2026-11-29T21:01:17.236Z",
+    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
+    "track_name": "Trophy",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
+  },
+  {
+    "played_at": "2026-11-29T21:02:58.537Z",
+    "track_id": "3z5fPVImx59TSttFEDZbFJ",
+    "track_name": "Meet Her at the Loveparade - Radio Edit",
+    "artists": [
+      "Da Hool"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2731fac67a8afb56f7a42d24dcd"
+  },
+  {
+    "played_at": "2026-11-29T21:05:24.542Z",
+    "track_id": "2Km5bhOuAWctboSc7w6Lur",
+    "track_name": "Sugar Water Cyanide",
+    "artists": [
+      "Rebecca Black"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2731b0ebd92e279013e2a37ae1c"
+  },
+  {
+    "played_at": "2026-11-29T21:06:50.338Z",
+    "track_id": "7fs987YIvu0kRjfJYnnt5G",
+    "track_name": "Job Application",
+    "artists": [
+      "Chase Icon"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27336f251a396493bf87d2e01b8"
+  },
+  {
+    "played_at": "2026-11-29T21:08:49.229Z",
+    "track_id": "5JYPXqMwYc0zTODQdjMEZN",
+    "track_name": "Deli",
+    "artists": [
+      "Ice Spice"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2733a696fc544995ab8d0d6765f"
+  },
+  {
+    "played_at": "2026-11-29T21:11:01.249Z",
+    "track_id": "6LMdNshhDtSq5pUSlPjTsE",
+    "track_name": "crank 2",
+    "artists": [
+      "Slayyyter"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2733f1b3ae41c6946ad1f98902f"
+  },
+  {
+    "played_at": "2026-11-29T21:13:07.439Z",
+    "track_id": "4KmkJjHTNlr1jFY56Lyz4E",
+    "track_name": "PINKY UP",
+    "artists": [
+      "KATSEYE"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273f995fcdb4d6f1c273a3bc56b"
+  },
+  {
+    "played_at": "2026-11-29T21:19:22.798Z",
+    "track_id": "30cSNer6TV8x2utjULVeQ5",
+    "track_name": "SOS",
+    "artists": [
+      "Rihanna"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273d744a51e193d52170070062b"
+  },
+  {
+    "played_at": "2026-11-29T21:22:20.195Z",
+    "track_id": "7a6HVxpLhW7hRL9JcFZl16",
+    "track_name": "Next Level Charli",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2730d67f5dfe2e86a4cdae439ce"
+  },
+  {
+    "played_at": "2026-11-29T21:24:47.399Z",
+    "track_id": "0ZzHRRPxUmNVr4vWNnlDAe",
+    "track_name": "Stars",
+    "artists": [
+      "PinkPantheress"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2732a6a5bd7ec690d91a384245d"
+  },
+  {
+    "played_at": "2026-11-29T21:32:27.378Z",
+    "track_id": "1p43kILkdRZOreAYL3bpul",
+    "track_name": "Dread",
+    "artists": [
+      "A. G. Cook"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273487bfecd06762baec2d11a5b"
   }
 ]
