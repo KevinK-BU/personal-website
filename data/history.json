@@ -1,125 +1,5 @@
 [
   {
-    "played_at": "2026-10-24T19:21:04.666Z",
-    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
-    "track_name": "Dying for You",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
-  },
-  {
-    "played_at": "2026-10-24T19:23:16.266Z",
-    "track_id": "4GvIHtWAavGmq5WkWpvroZ",
-    "track_name": "365 featuring shygirl",
-    "artists": [
-      "Charli xcx",
-      "Shygirl"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273e2e5b6545fc8a2e4fdb9cbc9"
-  },
-  {
-    "played_at": "2026-10-24T19:27:07.595Z",
-    "track_id": "1GnOfC2wWHGiui18OH0Mig",
-    "track_name": "Waschesalon",
-    "artists": [
-      "Rebecca Black"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2730de2fb7fcc6d57fb60f58b9a"
-  },
-  {
-    "played_at": "2026-10-24T19:28:27.661Z",
-    "track_id": "5JZnjM9ijpit0d5zjT8MM7",
-    "track_name": "Satisfaction",
-    "artists": [
-      "Benny Benassi",
-      "The Biz"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273209d819070f60c3daa45cd6b"
-  },
-  {
-    "played_at": "2026-10-24T19:30:11.672Z",
-    "track_id": "0IsIY8pfu1yaGkPUD7pkDx",
-    "track_name": "Guess featuring billie eilish",
-    "artists": [
-      "Charli xcx",
-      "Billie Eilish"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
-  },
-  {
-    "played_at": "2026-10-24T19:31:10.604Z",
-    "track_id": "0BBmhTKDbkCoDt68VgZ0jj",
-    "track_name": "Women Respond to Bass",
-    "artists": [
-      "Sextile"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27369920ea45c4829ef58bdaa6a"
-  },
-  {
-    "played_at": "2026-10-24T19:32:54.398Z",
-    "track_id": "3NxXZVLBdHsNMOaTvBaF3b",
-    "track_name": "Hootie Frutti",
-    "artists": [
-      "KATSEYE"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273afd4b9af9abd97c746ba6d74"
-  },
-  {
-    "played_at": "2026-10-24T19:35:06.853Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-10-24T19:38:24.908Z",
-    "track_id": "5JYPXqMwYc0zTODQdjMEZN",
-    "track_name": "Deli",
-    "artists": [
-      "Ice Spice"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733a696fc544995ab8d0d6765f"
-  },
-  {
-    "played_at": "2026-10-24T19:44:41.895Z",
-    "track_id": "22l7ocwYpEYGvYpM9T2C5K",
-    "track_name": "maggots for brains",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
-  },
-  {
-    "played_at": "2026-10-24T22:26:54.857Z",
-    "track_id": "4HQMNDSYtXgZvsCHIsuWTS",
-    "track_name": "Persona",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-10-24T22:29:24.774Z",
-    "track_id": "51vArgRF64yIWk3JIcRITo",
-    "track_name": "Pink in the Night",
-    "artists": [
-      "Mitski"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273c428f67b4a9b7e1114dfc117"
-  },
-  {
-    "played_at": "2026-10-24T22:39:14.221Z",
-    "track_id": "6wf7Yu7cxBSPrRlWeSeK0Q",
-    "track_name": "What Was I Made For? [From The Motion Picture \"Barbie\"]",
-    "artists": [
-      "Billie Eilish"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273ed317ec13d3de9e01fb99c9e"
-  },
-  {
     "played_at": "2026-10-25T03:00:10.085Z",
     "track_id": "2Co0IjcLTSHMtodwD4gzfg",
     "track_name": "I Bet on Losing Dogs",
@@ -7666,5 +7546,14 @@
       "Tinashe"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b273f8dc54881b35310061266cdf"
+  },
+  {
+    "played_at": "2026-11-29T00:16:58.958Z",
+    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
+    "track_name": "Dying for You",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
   }
 ]
