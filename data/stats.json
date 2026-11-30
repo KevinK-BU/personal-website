@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-11-22T22:19:14.113Z",
-  "week_end": "2026-11-29T22:19:14.113Z",
-  "total_plays": 138,
+  "week_start": "2026-11-23T04:50:33.362Z",
+  "week_end": "2026-11-30T04:50:33.362Z",
+  "total_plays": 118,
   "top_track": {
     "name": "Club classics featuring bb trickz",
     "artists": [
@@ -14,7 +14,7 @@
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 52
+      "count": 46
     },
     {
       "name": "Bb trickz",
@@ -25,5 +25,5 @@
       "count": 13
     }
   ],
-  "updated_at": "2026-11-29T22:19:14.114Z"
+  "updated_at": "2026-11-30T04:50:33.363Z"
 }
