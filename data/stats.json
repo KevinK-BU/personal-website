@@ -1,29 +1,28 @@
 {
-  "week_start": "2026-11-24T12:41:53.231Z",
-  "week_end": "2026-12-01T12:41:53.231Z",
-  "total_plays": 130,
+  "week_start": "2026-11-25T13:19:33.419Z",
+  "week_end": "2026-12-02T13:19:33.419Z",
+  "total_plays": 103,
   "top_track": {
-    "name": "Club classics featuring bb trickz",
+    "name": "pink diamond",
     "artists": [
-      "Charli xcx",
-      "Bb trickz"
+      "Charli xcx"
     ],
-    "play_count": 16,
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
+    "play_count": 6,
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735b8ef3c9b30d307df5245bfa"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 49
+      "count": 39
+    },
+    {
+      "name": "Rebecca Black",
+      "count": 7
     },
     {
       "name": "Bb trickz",
-      "count": 16
-    },
-    {
-      "name": "Teriyaki Boyz",
-      "count": 13
+      "count": 5
     }
   ],
-  "updated_at": "2026-12-01T12:41:53.232Z"
+  "updated_at": "2026-12-02T13:19:33.420Z"
 }
