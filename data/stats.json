@@ -1,28 +1,28 @@
 {
-  "week_start": "2026-11-25T13:19:33.419Z",
-  "week_end": "2026-12-02T13:19:33.419Z",
-  "total_plays": 103,
+  "week_start": "2026-11-26T17:36:00.191Z",
+  "week_end": "2026-12-03T17:36:00.191Z",
+  "total_plays": 144,
   "top_track": {
-    "name": "pink diamond",
+    "name": "Dying for You",
     "artists": [
       "Charli xcx"
     ],
-    "play_count": 6,
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735b8ef3c9b30d307df5245bfa"
+    "play_count": 8,
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 39
+      "count": 44
     },
     {
-      "name": "Rebecca Black",
-      "count": 7
+      "name": "Olivia Rodrigo",
+      "count": 10
     },
     {
-      "name": "Bb trickz",
-      "count": 5
+      "name": "Ariana Grande",
+      "count": 9
     }
   ],
-  "updated_at": "2026-12-02T13:19:33.420Z"
+  "updated_at": "2026-12-03T17:36:00.192Z"
 }
