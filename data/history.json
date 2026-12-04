@@ -1,168 +1,5 @@
 [
   {
-    "played_at": "2026-10-29T19:26:59.117Z",
-    "track_id": "3IcIIZMMS7UArJJPtEHXG8",
-    "track_name": "Obsessed",
-    "artists": [
-      "Mariah Carey"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273a9e20a20b9fc607d81f9c335"
-  },
-  {
-    "played_at": "2026-10-29T19:35:07.086Z",
-    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
-    "track_name": "Dying for You",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
-  },
-  {
-    "played_at": "2026-10-29T19:37:47.871Z",
-    "track_id": "3NxXZVLBdHsNMOaTvBaF3b",
-    "track_name": "Hootie Frutti",
-    "artists": [
-      "KATSEYE"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273afd4b9af9abd97c746ba6d74"
-  },
-  {
-    "played_at": "2026-10-29T19:40:20.881Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-10-29T19:56:15.953Z",
-    "track_id": "5JYPXqMwYc0zTODQdjMEZN",
-    "track_name": "Deli",
-    "artists": [
-      "Ice Spice"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733a696fc544995ab8d0d6765f"
-  },
-  {
-    "played_at": "2026-10-29T20:01:08.561Z",
-    "track_id": "1DwscornXpj8fmOmYVlqZt",
-    "track_name": "Stateside + Zara Larsson",
-    "artists": [
-      "PinkPantheress",
-      "Zara Larsson"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273684ecc5bc1b724d0106ad694"
-  },
-  {
-    "played_at": "2026-10-29T20:06:53.862Z",
-    "track_id": "1GnOfC2wWHGiui18OH0Mig",
-    "track_name": "Waschesalon",
-    "artists": [
-      "Rebecca Black"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2730de2fb7fcc6d57fb60f58b9a"
-  },
-  {
-    "played_at": "2026-10-29T20:12:50.895Z",
-    "track_id": "4MpketOLD5KhtgWWOBuk9w",
-    "track_name": "SexOnTheBeat",
-    "artists": [
-      "ADÉLA"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2737defa29b13dc40d5a95bc9a0"
-  },
-  {
-    "played_at": "2026-10-29T20:16:31.899Z",
-    "track_id": "4MpketOLD5KhtgWWOBuk9w",
-    "track_name": "SexOnTheBeat",
-    "artists": [
-      "ADÉLA"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2737defa29b13dc40d5a95bc9a0"
-  },
-  {
-    "played_at": "2026-10-29T20:29:46.100Z",
-    "track_id": "1NIIHg8jXOq095MQiLxXzC",
-    "track_name": "Gag On It",
-    "artists": [
-      "Kim Petras"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273f7582ee1346c1288196cfe91"
-  },
-  {
-    "played_at": "2026-10-29T20:31:19.597Z",
-    "track_id": "50nNyORqALhcOWAlccFGa3",
-    "track_name": "Literal Legend - 2",
-    "artists": [
-      "Ayesha Erotica"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27370cdf4fc0b6b2dc937e2290e"
-  },
-  {
-    "played_at": "2026-10-29T20:34:05.905Z",
-    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
-    "track_name": "Dying for You",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
-  },
-  {
-    "played_at": "2026-10-30T03:28:30.489Z",
-    "track_id": "0CySZwyRJ0vyUqtSjM9i2k",
-    "track_name": "Club classics",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59"
-  },
-  {
-    "played_at": "2026-10-30T03:48:52.271Z",
-    "track_id": "3sX3c6QUPSAiKf77RZRf5B",
-    "track_name": "Causing a Commotion",
-    "artists": [
-      "Madonna"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2732f14ef42e50dcb91e71cedcc"
-  },
-  {
-    "played_at": "2026-10-30T03:59:44.182Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-10-30T04:01:24.555Z",
-    "track_id": "3z5fPVImx59TSttFEDZbFJ",
-    "track_name": "Meet Her at the Loveparade - Radio Edit",
-    "artists": [
-      "Da Hool"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2731fac67a8afb56f7a42d24dcd"
-  },
-  {
-    "played_at": "2026-10-30T04:02:45.378Z",
-    "track_id": "7fs987YIvu0kRjfJYnnt5G",
-    "track_name": "Job Application",
-    "artists": [
-      "Chase Icon"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27336f251a396493bf87d2e01b8"
-  },
-  {
-    "played_at": "2026-10-30T06:25:43.460Z",
-    "track_id": "3NxXZVLBdHsNMOaTvBaF3b",
-    "track_name": "Hootie Frutti",
-    "artists": [
-      "KATSEYE"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273afd4b9af9abd97c746ba6d74"
-  },
-  {
     "played_at": "2026-10-30T23:46:49.674Z",
     "track_id": "21C6u4k9di4S7w4JsQS1k7",
     "track_name": "On Your Mind (feat. Lil Yachty)",
@@ -7286,5 +7123,172 @@
       "Charli xcx"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
+  },
+  {
+    "played_at": "2026-12-03T17:37:10.322Z",
+    "track_id": "6K8VQ84MqhsoakN5MjrnVR",
+    "track_name": "Supercut",
+    "artists": [
+      "Lorde"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273f8553e18a11209d4becd0336"
+  },
+  {
+    "played_at": "2026-12-03T17:42:05.351Z",
+    "track_id": "0SiywuOBRcynK0uKGWdCnn",
+    "track_name": "Bad Romance",
+    "artists": [
+      "Lady Gaga"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735c9890c0456a3719eeecd8aa"
+  },
+  {
+    "played_at": "2026-12-03T17:47:44.012Z",
+    "track_id": "3FZoov0ORtnr8TznSNI1y2",
+    "track_name": "brand new chanel$",
+    "artists": [
+      "Slayyyter"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2733103722365f06b955e03d7a8"
+  },
+  {
+    "played_at": "2026-12-03T17:51:09.420Z",
+    "track_id": "7mDKRYiqejoHzP7dQGxLys",
+    "track_name": "212",
+    "artists": [
+      "Azealia Banks",
+      "Lazy Jay"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273085259544559298a0c6d2df9"
+  },
+  {
+    "played_at": "2026-12-03T17:54:35.843Z",
+    "track_id": "7srqyRb5plksW5k65itXDB",
+    "track_name": "Girl, so confusing featuring lorde",
+    "artists": [
+      "Charli xcx",
+      "Lorde"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
+  },
+  {
+    "played_at": "2026-12-03T17:58:05.481Z",
+    "track_id": "5fJZwKCPUicgfqkmh1R8ES",
+    "track_name": "Green Light",
+    "artists": [
+      "Beyoncé"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273632e4eafb2ffba59a2ae4500"
+  },
+  {
+    "played_at": "2026-12-03T18:02:21.969Z",
+    "track_id": "5qzLdvRViHUrRNdkpakG7C",
+    "track_name": "BATICANO",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2732ea1f035463d11e1fc3b193d"
+  },
+  {
+    "played_at": "2026-12-03T18:04:45.074Z",
+    "track_id": "23uUytja1B1mUOOIoygf6u",
+    "track_name": "Angels in Tibet",
+    "artists": [
+      "Amaarae"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273c8ddabbbb56597f7f1fc6828"
+  },
+  {
+    "played_at": "2026-12-03T18:08:38.538Z",
+    "track_id": "3qGHAKgjQruzj6doKkyEb5",
+    "track_name": "Unlock it (Lock It) - feat. Kim Petras and Jay Park",
+    "artists": [
+      "Charli xcx",
+      "Kim Petras",
+      "Jay Park"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273da30209ea35caf1d46931818"
+  },
+  {
+    "played_at": "2026-12-03T18:12:31.436Z",
+    "track_id": "1GnOfC2wWHGiui18OH0Mig",
+    "track_name": "Waschesalon",
+    "artists": [
+      "Rebecca Black"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2730de2fb7fcc6d57fb60f58b9a"
+  },
+  {
+    "played_at": "2026-12-03T18:15:02.537Z",
+    "track_id": "7p2raGiQopzdSeYnWLwehY",
+    "track_name": "Magic Metal Montana",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
+  },
+  {
+    "played_at": "2026-12-03T18:52:55.893Z",
+    "track_id": "4WY3HyGXsWqjFRCVD6gnTe",
+    "track_name": "Baby Boy (feat. Sean Paul)",
+    "artists": [
+      "Beyoncé",
+      "Sean Paul"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27345680a4a57c97894490a01c1"
+  },
+  {
+    "played_at": "2026-12-03T20:05:33.462Z",
+    "track_id": "5fKTkCOpnyJko7jZqpbJnX",
+    "track_name": "Last Dance",
+    "artists": [
+      "Donna Summer"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2731f9e9f704f7dc5bfd0063e72"
+  },
+  {
+    "played_at": "2026-12-04T03:17:57.679Z",
+    "track_id": "5oO3drDxtziYU2H1X23ZIp",
+    "track_name": "Love On The Brain",
+    "artists": [
+      "Rihanna"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2736be9bac15995f089579074de"
+  },
+  {
+    "played_at": "2026-12-04T04:51:48.975Z",
+    "track_id": "2Km5bhOuAWctboSc7w6Lur",
+    "track_name": "Sugar Water Cyanide",
+    "artists": [
+      "Rebecca Black"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2731b0ebd92e279013e2a37ae1c"
+  },
+  {
+    "played_at": "2026-12-04T05:01:58.600Z",
+    "track_id": "0e4u0sFRGxHL4U2iFBrUvZ",
+    "track_name": "cigarette smoke",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
+  },
+  {
+    "played_at": "2026-12-04T05:04:45.380Z",
+    "track_id": "44MuEHdlociG8KjhPhOVw5",
+    "track_name": "Padam Padam",
+    "artists": [
+      "Kylie Minogue"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27397382c8f649a621b96bbb819"
+  },
+  {
+    "played_at": "2026-12-04T06:33:12.940Z",
+    "track_id": "2RdEC8Ff83WkX7kDVCHseE",
+    "track_name": "party 4 u",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735b8ef3c9b30d307df5245bfa"
   }
 ]

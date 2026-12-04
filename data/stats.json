@@ -1,28 +1,28 @@
 {
-  "week_start": "2026-11-26T17:36:00.191Z",
-  "week_end": "2026-12-03T17:36:00.191Z",
-  "total_plays": 144,
+  "week_start": "2026-11-27T10:01:30.208Z",
+  "week_end": "2026-12-04T10:01:30.208Z",
+  "total_plays": 146,
   "top_track": {
     "name": "Dying for You",
     "artists": [
       "Charli xcx"
     ],
-    "play_count": 8,
+    "play_count": 7,
     "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 44
+      "count": 42
     },
     {
       "name": "Olivia Rodrigo",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Ariana Grande",
       "count": 9
     }
   ],
-  "updated_at": "2026-12-03T17:36:00.192Z"
+  "updated_at": "2026-12-04T10:01:30.209Z"
 }
