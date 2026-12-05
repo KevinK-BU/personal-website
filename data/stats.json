@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-11-28T02:16:39.412Z",
-  "week_end": "2026-12-05T02:16:39.412Z",
-  "total_plays": 151,
+  "week_start": "2026-11-28T12:44:37.233Z",
+  "week_end": "2026-12-05T12:44:37.233Z",
+  "total_plays": 150,
   "top_track": {
     "name": "Dying for You",
     "artists": [
@@ -13,7 +13,7 @@
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Olivia Rodrigo",
@@ -24,5 +24,5 @@
       "count": 9
     }
   ],
-  "updated_at": "2026-12-05T02:16:39.413Z"
+  "updated_at": "2026-12-05T12:44:37.234Z"
 }
