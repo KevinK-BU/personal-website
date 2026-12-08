@@ -1,41 +1,5 @@
 [
   {
-    "played_at": "2026-11-03T06:05:38.289Z",
-    "track_id": "4t9PBD27dndlf6YMBK2ROc",
-    "track_name": "Track 10",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273da30209ea35caf1d46931818"
-  },
-  {
-    "played_at": "2026-11-03T15:43:36.397Z",
-    "track_id": "4fwJzG3arwvfC1ZbRdracJ",
-    "track_name": "Flo Jackson",
-    "artists": [
-      "Flo Milli"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27343399616dd0a4a8b79d6d8c3"
-  },
-  {
-    "played_at": "2026-11-03T15:52:19.655Z",
-    "track_id": "1GnOfC2wWHGiui18OH0Mig",
-    "track_name": "Waschesalon",
-    "artists": [
-      "Rebecca Black"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2730de2fb7fcc6d57fb60f58b9a"
-  },
-  {
-    "played_at": "2026-11-03T15:54:01.587Z",
-    "track_id": "6LMdNshhDtSq5pUSlPjTsE",
-    "track_name": "crank 2",
-    "artists": [
-      "Slayyyter"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733f1b3ae41c6946ad1f98902f"
-  },
-  {
     "played_at": "2026-11-03T20:35:29.856Z",
     "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
     "track_name": "Dying for You",
@@ -7329,5 +7293,126 @@
       "The Pussycat Dolls"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b2738cc44129c3b11adec74058d6"
+  },
+  {
+    "played_at": "2026-12-08T04:42:10.999Z",
+    "track_id": "180AbZduI6bYQIzwCHRwu9",
+    "track_name": "A Night To Remember",
+    "artists": [
+      "beabadoobee",
+      "Laufey"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27303ea1900840b8804f779f7b3"
+  },
+  {
+    "played_at": "2026-12-08T06:42:42.305Z",
+    "track_id": "56xHMIfQPoe0prrSi3BGhf",
+    "track_name": "Can’t Catch Me Now - from The Hunger Games: The Ballad of Songbirds & Snakes",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27303048c76bec2bdfa92703a5a"
+  },
+  {
+    "played_at": "2026-12-08T06:45:15.861Z",
+    "track_id": "2fYEyFnXOdpuE2E0FlPUyV",
+    "track_name": "PARTY ALL WEEK BITCH",
+    "artists": [
+      "Cortisa Star"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2737cc7823e513781577eebcbfe"
+  },
+  {
+    "played_at": "2026-12-08T06:54:42.513Z",
+    "track_id": "6Eiu7cflRNm6pCSSo1XeE1",
+    "track_name": "You - Ha Ha Ha",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27352be89583b62dfbc2908c87d"
+  },
+  {
+    "played_at": "2026-12-08T07:10:57.807Z",
+    "track_id": "0MP4nheWCUxoztTK5yqb3g",
+    "track_name": "Get Happy / Happy Days Are Here Again - Live from the Dolby Theatre",
+    "artists": [
+      "Cynthia Erivo",
+      "Ariana Grande"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273c111a1f33d362055e786fdf1"
+  },
+  {
+    "played_at": "2026-12-08T07:14:22.380Z",
+    "track_id": "16xRAbH0vI3iKvDEhWQ4ZO",
+    "track_name": "less",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2736949b83f85d782b21ce70583"
+  },
+  {
+    "played_at": "2026-12-08T07:18:51.304Z",
+    "track_id": "3BucMqBqIR5Aw7MrUkF00y",
+    "track_name": "Ain't No Way",
+    "artists": [
+      "Aretha Franklin"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2733443b2f12a45d9a05b0d7c33"
+  },
+  {
+    "played_at": "2026-12-08T07:21:36.003Z",
+    "track_id": "7khptwU7crauf2m6NQAELh",
+    "track_name": "(You Make Me Feel Like) A Natural Woman - 2021 Remaster",
+    "artists": [
+      "Aretha Franklin"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273eac6b999cde838c810943737"
+  },
+  {
+    "played_at": "2026-12-08T07:24:38.124Z",
+    "track_id": "74VR3AkGPhbYXnxcOYa16x",
+    "track_name": "Strangers In The Night",
+    "artists": [
+      "Frank Sinatra"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27350bb7ca1fe7e98df87ce41d9"
+  },
+  {
+    "played_at": "2026-12-08T07:27:21.166Z",
+    "track_id": "4feXcsElKIVsGwkbnTHAfV",
+    "track_name": "Somethin' Stupid",
+    "artists": [
+      "Frank Sinatra",
+      "Nancy Sinatra"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2733e2331ff09f59ea3c87fe5d6"
+  },
+  {
+    "played_at": "2026-12-08T07:31:13.727Z",
+    "track_id": "0MP4nheWCUxoztTK5yqb3g",
+    "track_name": "Get Happy / Happy Days Are Here Again - Live from the Dolby Theatre",
+    "artists": [
+      "Cynthia Erivo",
+      "Ariana Grande"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273c111a1f33d362055e786fdf1"
+  },
+  {
+    "played_at": "2026-12-08T07:35:38.620Z",
+    "track_id": "154Ada4WZXskIMnsKiy26u",
+    "track_name": "Let's Have A Kiki",
+    "artists": [
+      "Scissor Sisters"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27364ee195e95d5783463b8b293"
+  },
+  {
+    "played_at": "2026-12-08T07:44:45.447Z",
+    "track_id": "4KvHJkVdQQrskjVfGoYedT",
+    "track_name": "Sissy That Walk",
+    "artists": [
+      "RuPaul"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273a32afa362c5aafe5b962f351"
   }
 ]
