@@ -1,28 +1,28 @@
 {
-  "week_start": "2026-11-30T14:23:05.123Z",
-  "week_end": "2026-12-07T14:23:05.123Z",
-  "total_plays": 178,
+  "week_start": "2026-12-01T04:41:41.684Z",
+  "week_end": "2026-12-08T04:41:41.684Z",
+  "total_plays": 185,
   "top_track": {
     "name": "We Like To Party! (The Vengabus)",
     "artists": [
       "Vengaboys"
     ],
-    "play_count": 9,
+    "play_count": 13,
     "album_art": "https://i.scdn.co/image/ab67616d0000b27350fcab12b2e2e0ee0019ac53"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Olivia Rodrigo",
-      "count": 12
+      "count": 13
     },
     {
-      "name": "Ariana Grande",
-      "count": 10
+      "name": "Vengaboys",
+      "count": 13
     }
   ],
-  "updated_at": "2026-12-07T14:23:05.124Z"
+  "updated_at": "2026-12-08T04:41:41.684Z"
 }
