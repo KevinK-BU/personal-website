@@ -1,6 +1,6 @@
 {
-  "week_start": "2026-12-02T04:24:01.496Z",
-  "week_end": "2026-12-09T04:24:01.496Z",
+  "week_start": "2026-12-02T22:51:30.540Z",
+  "week_end": "2026-12-09T22:51:30.540Z",
   "total_plays": 201,
   "top_track": {
     "name": "We Like To Party! (The Vengabus)",
@@ -13,16 +13,16 @@
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 32
-    },
-    {
-      "name": "Olivia Rodrigo",
-      "count": 13
+      "count": 36
     },
     {
       "name": "Vengaboys",
       "count": 13
+    },
+    {
+      "name": "Olivia Rodrigo",
+      "count": 10
     }
   ],
-  "updated_at": "2026-12-09T04:24:01.496Z"
+  "updated_at": "2026-12-09T22:51:30.541Z"
 }
