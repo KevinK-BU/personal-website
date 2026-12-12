@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-12-04T04:54:53.225Z",
-  "week_end": "2026-12-11T04:54:53.225Z",
-  "total_plays": 192,
+  "week_start": "2026-12-05T00:55:10.354Z",
+  "week_end": "2026-12-12T00:55:10.354Z",
+  "total_plays": 190,
   "top_track": {
     "name": "We Like To Party! (The Vengabus)",
     "artists": [
@@ -13,7 +13,7 @@
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 34
+      "count": 28
     },
     {
       "name": "Vengaboys",
@@ -24,5 +24,5 @@
       "count": 13
     }
   ],
-  "updated_at": "2026-12-11T04:54:53.227Z"
+  "updated_at": "2026-12-12T00:55:10.355Z"
 }
