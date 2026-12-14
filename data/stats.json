@@ -1,28 +1,28 @@
 {
-  "week_start": "2026-12-07T02:47:31.766Z",
-  "week_end": "2026-12-14T02:47:31.766Z",
-  "total_plays": 211,
+  "week_start": "2026-12-07T20:08:29.252Z",
+  "week_end": "2026-12-14T20:08:29.252Z",
+  "total_plays": 230,
   "top_track": {
-    "name": "We Like To Party! (The Vengabus)",
+    "name": "You Spin Me Round (Like a Record)",
     "artists": [
-      "Vengaboys"
+      "Dead Or Alive"
     ],
-    "play_count": 13,
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27350fcab12b2e2e0ee0019ac53"
+    "play_count": 10,
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273bd0c47e4cfb4ee327e53bc73"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 29
+      "count": 37
     },
     {
       "name": "Olivia Rodrigo",
-      "count": 16
+      "count": 17
     },
     {
-      "name": "Vengaboys",
+      "name": "KATSEYE",
       "count": 13
     }
   ],
-  "updated_at": "2026-12-14T02:47:31.768Z"
+  "updated_at": "2026-12-14T20:08:29.253Z"
 }
