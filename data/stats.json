@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-12-07T20:08:29.252Z",
-  "week_end": "2026-12-14T20:08:29.252Z",
-  "total_plays": 230,
+  "week_start": "2026-12-08T17:20:50.505Z",
+  "week_end": "2026-12-15T17:20:50.505Z",
+  "total_plays": 210,
   "top_track": {
     "name": "You Spin Me Round (Like a Record)",
     "artists": [
@@ -13,7 +13,7 @@
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 37
+      "count": 34
     },
     {
       "name": "Olivia Rodrigo",
@@ -24,5 +24,5 @@
       "count": 13
     }
   ],
-  "updated_at": "2026-12-14T20:08:29.253Z"
+  "updated_at": "2026-12-15T17:20:50.506Z"
 }

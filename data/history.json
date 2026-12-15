@@ -1,105 +1,5 @@
 [
   {
-    "played_at": "2026-11-09T22:35:04.088Z",
-    "track_id": "6B9vc7gkNV2deK7snl9OUg",
-    "track_name": "is love for me?",
-    "artists": [
-      "Erika Tinsley"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273b531aa7349bc495598218e6b"
-  },
-  {
-    "played_at": "2026-11-09T22:39:27.534Z",
-    "track_id": "4XYCWx98N3h7Y4FtDFmpd5",
-    "track_name": "purple",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
-  },
-  {
-    "played_at": "2026-11-09T22:43:31.731Z",
-    "track_id": "4QIo4oxwzzafcBWkKjDpXY",
-    "track_name": "xanny",
-    "artists": [
-      "Billie Eilish"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27350a3147b4edd7701a876c6ce"
-  },
-  {
-    "played_at": "2026-11-09T22:45:09.165Z",
-    "track_id": "7wTqEW5nrMhvyEhEyTnOMd",
-    "track_name": "The Cut That Always Bleeds",
-    "artists": [
-      "Conan Gray"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27388e3cda6d29b2552d4d6bc43"
-  },
-  {
-    "played_at": "2026-11-09T23:40:08.123Z",
-    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
-    "track_name": "Dying for You",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
-  },
-  {
-    "played_at": "2026-11-09T23:42:11.835Z",
-    "track_id": "0CySZwyRJ0vyUqtSjM9i2k",
-    "track_name": "Club classics",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59"
-  },
-  {
-    "played_at": "2026-11-09T23:43:34.546Z",
-    "track_id": "5xyaPwLmgoyGlDDu2H0Uix",
-    "track_name": "365 featuring shygirl",
-    "artists": [
-      "Charli xcx",
-      "Shygirl"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
-  },
-  {
-    "played_at": "2026-11-09T23:44:48.103Z",
-    "track_id": "5hyq3LBlCfjRQAFkdQwe8o",
-    "track_name": "Vroom Vroom",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-11-10T04:21:55.030Z",
-    "track_id": "5CZ40GBx1sQ9agT82CLQCT",
-    "track_name": "traitor",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a"
-  },
-  {
-    "played_at": "2026-11-10T04:25:25.898Z",
-    "track_id": "6dOtVTDdiauQNBQEDOtlAB",
-    "track_name": "BIRDS OF A FEATHER",
-    "artists": [
-      "Billie Eilish"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62"
-  },
-  {
-    "played_at": "2026-11-10T04:29:49.438Z",
-    "track_id": "4XYCWx98N3h7Y4FtDFmpd5",
-    "track_name": "purple",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
-  },
-  {
     "played_at": "2026-11-11T01:02:28.317Z",
     "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
     "track_name": "Dying for You",
@@ -7476,5 +7376,96 @@
       "Charli xcx"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+  },
+  {
+    "played_at": "2026-12-15T00:33:58.244Z",
+    "track_id": "59hKzj0h6ElhQv8rBqvpUz",
+    "track_name": "Santa Baby",
+    "artists": [
+      "Eartha Kitt"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27308d408dfda7ef0b3c9409224"
+  },
+  {
+    "played_at": "2026-12-15T01:07:24.076Z",
+    "track_id": "0P2vAvvWni2tNXOdbH3JFk",
+    "track_name": "Hazy Shade of Winter",
+    "artists": [
+      "The Bangles"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273fed4a89ebe66064c67f2f4ea"
+  },
+  {
+    "played_at": "2026-12-15T01:11:26.872Z",
+    "track_id": "7mS8RbJji2UZAaguRGsOCH",
+    "track_name": "Me Against the Music (feat. Madonna) - LP Version / Video Mix",
+    "artists": [
+      "Britney Spears",
+      "Madonna"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273efc6988972cb04105f002cd4"
+  },
+  {
+    "played_at": "2026-12-15T01:19:37.580Z",
+    "track_id": "2Km5bhOuAWctboSc7w6Lur",
+    "track_name": "Sugar Water Cyanide",
+    "artists": [
+      "Rebecca Black"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2731b0ebd92e279013e2a37ae1c"
+  },
+  {
+    "played_at": "2026-12-15T01:24:18.060Z",
+    "track_id": "3esa6U8KpeYfvBrJJC6JFd",
+    "track_name": "i think he's got a girl",
+    "artists": [
+      "Slayyyter"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b"
+  },
+  {
+    "played_at": "2026-12-15T02:51:43.123Z",
+    "track_id": "4EoJ151oQ5jY48z4RhSE96",
+    "track_name": "the cure",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a"
+  },
+  {
+    "played_at": "2026-12-15T02:55:58.661Z",
+    "track_id": "4XYCWx98N3h7Y4FtDFmpd5",
+    "track_name": "purple",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
+  },
+  {
+    "played_at": "2026-12-15T03:06:28.523Z",
+    "track_id": "4EoJ151oQ5jY48z4RhSE96",
+    "track_name": "the cure",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a"
+  },
+  {
+    "played_at": "2026-12-15T03:14:05.034Z",
+    "track_id": "4g6L1ng6OP24fgTRnK7E6W",
+    "track_name": "I’m Afraid",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
+  },
+  {
+    "played_at": "2026-12-15T03:30:02.986Z",
+    "track_id": "4HQMNDSYtXgZvsCHIsuWTS",
+    "track_name": "Persona",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
   }
 ]
