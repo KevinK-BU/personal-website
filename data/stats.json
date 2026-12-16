@@ -1,28 +1,29 @@
 {
-  "week_start": "2026-12-08T17:20:50.505Z",
-  "week_end": "2026-12-15T17:20:50.505Z",
-  "total_plays": 210,
+  "week_start": "2026-12-09T09:00:29.478Z",
+  "week_end": "2026-12-16T09:00:29.478Z",
+  "total_plays": 212,
   "top_track": {
-    "name": "You Spin Me Round (Like a Record)",
+    "name": "Me Against the Music (feat. Madonna) - LP Version / Video Mix",
     "artists": [
-      "Dead Or Alive"
+      "Britney Spears",
+      "Madonna"
     ],
-    "play_count": 10,
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273bd0c47e4cfb4ee327e53bc73"
+    "play_count": 7,
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273efc6988972cb04105f002cd4"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 34
+      "count": 37
     },
     {
       "name": "Olivia Rodrigo",
-      "count": 17
+      "count": 19
     },
     {
-      "name": "KATSEYE",
-      "count": 13
+      "name": "Toby Fox",
+      "count": 10
     }
   ],
-  "updated_at": "2026-12-15T17:20:50.506Z"
+  "updated_at": "2026-12-16T09:00:29.480Z"
 }
