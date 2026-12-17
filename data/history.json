@@ -7523,5 +7523,24 @@
       "Caroline Polachek"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
+  },
+  {
+    "played_at": "2026-12-17T02:47:45.188Z",
+    "track_id": "1BPpJdD11gsDQno045HBz0",
+    "track_name": "No One Lasts Forever featuring David Cronenberg",
+    "artists": [
+      "Charli xcx",
+      "David Cronenberg"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
+  },
+  {
+    "played_at": "2026-12-17T06:49:18.005Z",
+    "track_id": "1oFiPGBafH9Woo9AMwgBSl",
+    "track_name": "I'm Every Woman",
+    "artists": [
+      "Chaka Khan"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273622e8921ae2d4a48b508be5e"
   }
 ]
