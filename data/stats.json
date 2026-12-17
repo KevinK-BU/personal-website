@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-12-10T17:23:48.126Z",
-  "week_end": "2026-12-17T17:23:48.126Z",
-  "total_plays": 192,
+  "week_start": "2026-12-10T23:13:34.775Z",
+  "week_end": "2026-12-17T23:13:34.775Z",
+  "total_plays": 191,
   "top_track": {
     "name": "Me Against the Music (feat. Madonna) - LP Version / Video Mix",
     "artists": [
@@ -25,5 +25,5 @@
       "count": 10
     }
   ],
-  "updated_at": "2026-12-17T17:23:48.127Z"
+  "updated_at": "2026-12-17T23:13:34.777Z"
 }
