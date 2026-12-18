@@ -1,44 +1,5 @@
 [
   {
-    "played_at": "2026-11-13T18:20:27.198Z",
-    "track_id": "21C6u4k9di4S7w4JsQS1k7",
-    "track_name": "On Your Mind (feat. Lil Yachty)",
-    "artists": [
-      "FKA twigs",
-      "Lil Yachty"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27336698027f85abc9007ca544b"
-  },
-  {
-    "played_at": "2026-11-13T18:24:20.537Z",
-    "track_id": "3OHfY25tqY28d16oZczHc8",
-    "track_name": "Kill Bill",
-    "artists": [
-      "SZA"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273bc18bdade69ec5ef0bb25b17"
-  },
-  {
-    "played_at": "2026-11-13T18:25:40.611Z",
-    "track_id": "09gysnJpfQ3ublBmJDfcEC",
-    "track_name": "SAD GIRLZ LUV MONEY Remix (feat. Kali Uchis and Moliy)",
-    "artists": [
-      "Amaarae",
-      "Kali Uchis",
-      "MOLIY"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2739ce3288ac26035edf4351154"
-  },
-  {
-    "played_at": "2026-11-13T20:34:24.147Z",
-    "track_id": "6B9vc7gkNV2deK7snl9OUg",
-    "track_name": "is love for me?",
-    "artists": [
-      "Erika Tinsley"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273b531aa7349bc495598218e6b"
-  },
-  {
     "played_at": "2026-11-14T01:06:01.788Z",
     "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
     "track_name": "Dying for You",
@@ -7488,5 +7449,213 @@
       "SOPHIE"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b273e9c0c7255ac40aa40d29bfb3"
+  },
+  {
+    "played_at": "2026-12-18T20:54:38.451Z",
+    "track_id": "3h5T5JypYU7huFiVYhv1dr",
+    "track_name": "BbY WOW",
+    "artists": [
+      "KAROL G",
+      "Judeline",
+      "rusowsky"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368"
+  },
+  {
+    "played_at": "2026-12-18T21:03:35.925Z",
+    "track_id": "1BPpJdD11gsDQno045HBz0",
+    "track_name": "No One Lasts Forever featuring David Cronenberg",
+    "artists": [
+      "Charli xcx",
+      "David Cronenberg"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
+  },
+  {
+    "played_at": "2026-12-18T21:10:14.488Z",
+    "track_id": "5kfQK1Vb1mKSwzVn32Tarj",
+    "track_name": "The Boss - Single Version",
+    "artists": [
+      "Diana Ross"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273303a1d40609b8aa537b607c1"
+  },
+  {
+    "played_at": "2026-12-18T21:16:27.466Z",
+    "track_id": "7cioKB5CHVzk09SOtTyn0T",
+    "track_name": "Haunted",
+    "artists": [
+      "Beyoncé"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2730d1d6e9325275f104f8e33f3"
+  },
+  {
+    "played_at": "2026-12-18T21:48:53.053Z",
+    "track_id": "2EjXfH91m7f8HiJN1yQg97",
+    "track_name": "Rockin' Around The Christmas Tree",
+    "artists": [
+      "Brenda Lee"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2737845f74d6db14b400fa61cd3"
+  },
+  {
+    "played_at": "2026-12-18T22:01:36.490Z",
+    "track_id": "3my8nYpb74vfIPyRPo0zVq",
+    "track_name": "Show Me How You Burlesque - Original Motion Picture Soundtrack",
+    "artists": [
+      "Christina Aguilera"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27314aae62411aaf903a4c7a5f4"
+  },
+  {
+    "played_at": "2026-12-18T22:05:47.561Z",
+    "track_id": "1ChulFMnwxoD74Me8eX2TU",
+    "track_name": "You Spin Me Round (Like a Record)",
+    "artists": [
+      "Dead Or Alive"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273bd0c47e4cfb4ee327e53bc73"
+  },
+  {
+    "played_at": "2026-12-18T22:13:35.376Z",
+    "track_id": "7mS8RbJji2UZAaguRGsOCH",
+    "track_name": "Me Against the Music (feat. Madonna) - LP Version / Video Mix",
+    "artists": [
+      "Britney Spears",
+      "Madonna"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273efc6988972cb04105f002cd4"
+  },
+  {
+    "played_at": "2026-12-18T22:21:35.662Z",
+    "track_id": "4wu4cxboxoURK9ICEMA0jf",
+    "track_name": "hey boyyy",
+    "artists": [
+      "Slayyyter"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b"
+  },
+  {
+    "played_at": "2026-12-18T22:24:34.133Z",
+    "track_id": "1qEmFfgcLObUfQm0j1W2CK",
+    "track_name": "Late Night Talking",
+    "artists": [
+      "Harry Styles"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27382ce362511fb3d9dda6578ee"
+  },
+  {
+    "played_at": "2026-12-18T22:28:12.924Z",
+    "track_id": "1qZuf7zgRHKgfSijGm2CTy",
+    "track_name": "Femmebot (feat. Dorian Electra and Mykki Blanco)",
+    "artists": [
+      "Charli xcx",
+      "Dorian Electra",
+      "Mykki Blanco"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273da30209ea35caf1d46931818"
+  },
+  {
+    "played_at": "2026-12-18T22:31:34.936Z",
+    "track_id": "4Ex9FAh4a8HVlMRCPdzRWe",
+    "track_name": "4K",
+    "artists": [
+      "El Alfa",
+      "Darell",
+      "Noriel"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2738f941a0d1a3d9dc1512726cc"
+  },
+  {
+    "played_at": "2026-12-18T22:35:14.135Z",
+    "track_id": "6bzwoiUt0s1KDOedyy4OtQ",
+    "track_name": "High School",
+    "artists": [
+      "Nicki Minaj",
+      "Lil Wayne"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273fa2a62fe48c2c929c834c084"
+  },
+  {
+    "played_at": "2026-12-18T22:42:47.817Z",
+    "track_id": "56xHMIfQPoe0prrSi3BGhf",
+    "track_name": "Can’t Catch Me Now - from The Hunger Games: The Ballad of Songbirds & Snakes",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27303048c76bec2bdfa92703a5a"
+  },
+  {
+    "played_at": "2026-12-18T22:44:57.844Z",
+    "track_id": "5K9tfeoiztw94dyWzF39jq",
+    "track_name": "moment",
+    "artists": [
+      "Vierre Cloud"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273624db3b4894e5a32e3c0206a"
+  },
+  {
+    "played_at": "2026-12-18T22:48:08.049Z",
+    "track_id": "2PmMh2t7jAtN6cqFooA0Xy",
+    "track_name": "JOLENE",
+    "artists": [
+      "Beyoncé"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273208e593c3565dae1295b5a26"
+  },
+  {
+    "played_at": "2026-12-18T22:52:09.237Z",
+    "track_id": "3NhstUmrlhaN1M6hP8zMbb",
+    "track_name": "BABY NUEVA",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2732ea1f035463d11e1fc3b193d"
+  },
+  {
+    "played_at": "2026-12-18T22:54:19.126Z",
+    "track_id": "0yUaLqhsVsguBpoOPL4cO7",
+    "track_name": "In Ha Mood",
+    "artists": [
+      "Ice Spice"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273cf9b9ac12129c2d73a788caf"
+  },
+  {
+    "played_at": "2026-12-18T22:59:16.730Z",
+    "track_id": "4EoJ151oQ5jY48z4RhSE96",
+    "track_name": "the cure",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a"
+  },
+  {
+    "played_at": "2026-12-18T23:03:23.134Z",
+    "track_id": "6Xom58OOXk2SoU711L2IXO",
+    "track_name": "Moscow Mule",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72"
+  },
+  {
+    "played_at": "2026-12-18T23:09:46.432Z",
+    "track_id": "2H2ytI7ompfNmRkI2sq8Uk",
+    "track_name": "I LUV IT (feat. Playboi Carti)",
+    "artists": [
+      "Camila Cabello",
+      "Playboi Carti"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273127aebaf8cc68fa4d07c615f"
+  },
+  {
+    "played_at": "2026-12-18T23:11:42.032Z",
+    "track_id": "1KFVosfWWb6oic6sTx6Lxo",
+    "track_name": "Rock Music",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
   }
 ]
