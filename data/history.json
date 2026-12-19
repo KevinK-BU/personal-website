@@ -1,126 +1,5 @@
 [
   {
-    "played_at": "2026-11-14T01:06:01.788Z",
-    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
-    "track_name": "Dying for You",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
-  },
-  {
-    "played_at": "2026-11-14T01:11:09.638Z",
-    "track_id": "3FZoov0ORtnr8TznSNI1y2",
-    "track_name": "brand new chanel$",
-    "artists": [
-      "Slayyyter"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733103722365f06b955e03d7a8"
-  },
-  {
-    "played_at": "2026-11-14T01:15:15.985Z",
-    "track_id": "21C6u4k9di4S7w4JsQS1k7",
-    "track_name": "On Your Mind (feat. Lil Yachty)",
-    "artists": [
-      "FKA twigs",
-      "Lil Yachty"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27336698027f85abc9007ca544b"
-  },
-  {
-    "played_at": "2026-11-14T01:18:35.892Z",
-    "track_id": "19Fcrc0nJiwMKom00gS9SW",
-    "track_name": "Good Form",
-    "artists": [
-      "Nicki Minaj"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273540ab7c149079184e8724dc4"
-  },
-  {
-    "played_at": "2026-11-14T01:20:46.359Z",
-    "track_id": "1gZ7i4qxXkHZb1r6eioaAP",
-    "track_name": "Don't Cha",
-    "artists": [
-      "The Pussycat Dolls",
-      "Busta Rhymes"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738cc44129c3b11adec74058d6"
-  },
-  {
-    "played_at": "2026-11-14T02:37:31.455Z",
-    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
-    "track_name": "Dying for You",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
-  },
-  {
-    "played_at": "2026-11-14T02:37:55.329Z",
-    "track_id": "4GvIHtWAavGmq5WkWpvroZ",
-    "track_name": "365 featuring shygirl",
-    "artists": [
-      "Charli xcx",
-      "Shygirl"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273e2e5b6545fc8a2e4fdb9cbc9"
-  },
-  {
-    "played_at": "2026-11-14T02:38:54.799Z",
-    "track_id": "5JYPXqMwYc0zTODQdjMEZN",
-    "track_name": "Deli",
-    "artists": [
-      "Ice Spice"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733a696fc544995ab8d0d6765f"
-  },
-  {
-    "played_at": "2026-11-14T02:40:22.468Z",
-    "track_id": "0QkWikH5Z3U0f79T9iuF6c",
-    "track_name": "Judas",
-    "artists": [
-      "Lady Gaga"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ba15b951a5cff36133ca5bd"
-  },
-  {
-    "played_at": "2026-11-14T02:40:48.279Z",
-    "track_id": "7C7vnAW3L8ahsOGsZKY6EP",
-    "track_name": "KGB",
-    "artists": [
-      "ADÉLA"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273bca255ede660b4470b4c50e2"
-  },
-  {
-    "played_at": "2026-11-14T02:41:11.978Z",
-    "track_id": "4MpketOLD5KhtgWWOBuk9w",
-    "track_name": "SexOnTheBeat",
-    "artists": [
-      "ADÉLA"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2737defa29b13dc40d5a95bc9a0"
-  },
-  {
-    "played_at": "2026-11-14T02:41:43.723Z",
-    "track_id": "21C6u4k9di4S7w4JsQS1k7",
-    "track_name": "On Your Mind (feat. Lil Yachty)",
-    "artists": [
-      "FKA twigs",
-      "Lil Yachty"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27336698027f85abc9007ca544b"
-  },
-  {
-    "played_at": "2026-11-14T02:45:05.292Z",
-    "track_id": "4MpketOLD5KhtgWWOBuk9w",
-    "track_name": "SexOnTheBeat",
-    "artists": [
-      "ADÉLA"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2737defa29b13dc40d5a95bc9a0"
-  },
-  {
     "played_at": "2026-11-14T03:02:23.162Z",
     "track_id": "1VTEoni0vuY5eRjPKD3aqo",
     "track_name": "We Are Charlie Kirk",
@@ -7657,5 +7536,71 @@
       "Charli xcx"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
+  },
+  {
+    "played_at": "2026-12-18T23:15:26.129Z",
+    "track_id": "6LMdNshhDtSq5pUSlPjTsE",
+    "track_name": "crank 2",
+    "artists": [
+      "Slayyyter"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2733f1b3ae41c6946ad1f98902f"
+  },
+  {
+    "played_at": "2026-12-18T23:18:38.529Z",
+    "track_id": "3WOhcATHxK2SLNeP5W3v1v",
+    "track_name": "Guess featuring billie eilish",
+    "artists": [
+      "Charli xcx",
+      "Billie Eilish"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27383730a51081258e1358e9edc"
+  },
+  {
+    "played_at": "2026-12-18T23:22:15.297Z",
+    "track_id": "0TcJ7QWpggdSg8t0fHThHm",
+    "track_name": "LoveGame",
+    "artists": [
+      "Lady Gaga"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273613aaa3ae566d9f36008aed0"
+  },
+  {
+    "played_at": "2026-12-18T23:25:25.097Z",
+    "track_id": "4g6L1ng6OP24fgTRnK7E6W",
+    "track_name": "I’m Afraid",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
+  },
+  {
+    "played_at": "2026-12-18T23:33:38.553Z",
+    "track_id": "6wZOZ0votPhc8qdg4UFPtH",
+    "track_name": "dandelion",
+    "artists": [
+      "Ariana Grande"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735ab3c842fde848df7a4ee6d9"
+  },
+  {
+    "played_at": "2026-12-18T23:38:00.558Z",
+    "track_id": "6J5kc12BW5HuP3d7C3vvx8",
+    "track_name": "EoO",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411"
+  },
+  {
+    "played_at": "2026-12-18T23:47:44.901Z",
+    "track_id": "3h5T5JypYU7huFiVYhv1dr",
+    "track_name": "BbY WOW",
+    "artists": [
+      "KAROL G",
+      "Judeline",
+      "rusowsky"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368"
   }
 ]
