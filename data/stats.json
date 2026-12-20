@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-12-12T22:37:45.555Z",
-  "week_end": "2026-12-19T22:37:45.555Z",
-  "total_plays": 179,
+  "week_start": "2026-12-13T02:38:59.836Z",
+  "week_end": "2026-12-20T02:38:59.836Z",
+  "total_plays": 171,
   "top_track": {
     "name": "Me Against the Music (feat. Madonna) - LP Version / Video Mix",
     "artists": [
@@ -14,16 +14,16 @@
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 35
-    },
-    {
-      "name": "Olivia Rodrigo",
-      "count": 13
+      "count": 34
     },
     {
       "name": "Toby Fox",
       "count": 10
+    },
+    {
+      "name": "Olivia Rodrigo",
+      "count": 10
     }
   ],
-  "updated_at": "2026-12-19T22:37:45.557Z"
+  "updated_at": "2026-12-20T02:38:59.838Z"
 }
