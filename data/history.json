@@ -1,16 +1,5 @@
 [
   {
-    "played_at": "2026-11-16T17:26:48.089Z",
-    "track_id": "3h5T5JypYU7huFiVYhv1dr",
-    "track_name": "BbY WOW",
-    "artists": [
-      "KAROL G",
-      "Judeline",
-      "rusowsky"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368"
-  },
-  {
     "played_at": "2026-11-16T21:03:12.670Z",
     "track_id": "56pHllZT7QOacB0bP56ofx",
     "track_name": "Chasing Pavements",
@@ -7178,5 +7167,143 @@
       "rusowsky"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368"
+  },
+  {
+    "played_at": "2026-12-21T18:27:01.844Z",
+    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
+    "track_name": "Dying for You",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+  },
+  {
+    "played_at": "2026-12-21T18:29:05.507Z",
+    "track_id": "0CySZwyRJ0vyUqtSjM9i2k",
+    "track_name": "Club classics",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59"
+  },
+  {
+    "played_at": "2026-12-21T18:30:28.238Z",
+    "track_id": "5xyaPwLmgoyGlDDu2H0Uix",
+    "track_name": "365 featuring shygirl",
+    "artists": [
+      "Charli xcx",
+      "Shygirl"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
+  },
+  {
+    "played_at": "2026-12-21T18:35:04.447Z",
+    "track_id": "6ArVJSQ1sFiER2g0OtgU27",
+    "track_name": "Disco Stick",
+    "artists": [
+      "Dj Tameil"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273fc326db1a96863e632c33628"
+  },
+  {
+    "played_at": "2026-12-21T18:37:52.320Z",
+    "track_id": "1NvAqtx7PytXUytohhYXbk",
+    "track_name": "Secret (Shh)",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
+  },
+  {
+    "played_at": "2026-12-21T18:40:48.257Z",
+    "track_id": "7dUrhEQguPAglRgnACCzYw",
+    "track_name": "Ponyboy",
+    "artists": [
+      "SOPHIE"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273e9c0c7255ac40aa40d29bfb3"
+  },
+  {
+    "played_at": "2026-12-21T18:43:54.664Z",
+    "track_id": "5sMEEjviCkH6Rp5X2ZvIIc",
+    "track_name": "Everything is romantic",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59"
+  },
+  {
+    "played_at": "2026-12-21T18:48:01.576Z",
+    "track_id": "3BxWKCI06eQ5Od8TY2JBeA",
+    "track_name": "Buttons",
+    "artists": [
+      "The Pussycat Dolls"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2738cc44129c3b11adec74058d6"
+  },
+  {
+    "played_at": "2026-12-21T18:50:51.148Z",
+    "track_id": "6eqQLOOiqBnrwKQEzXoHll",
+    "track_name": "CRANK",
+    "artists": [
+      "Slayyyter"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2734c6a0c9499470002aa8ba96f"
+  },
+  {
+    "played_at": "2026-12-21T18:54:16.486Z",
+    "track_id": "4fixebDZAVToLbUCuEloa2",
+    "track_name": "Womanizer",
+    "artists": [
+      "Britney Spears"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2731abb421ac1fbbe52c127015e"
+  },
+  {
+    "played_at": "2026-12-21T18:57:40.432Z",
+    "track_id": "7ub14NqqyR1MDUTXyFBTzO",
+    "track_name": "Immaterial",
+    "artists": [
+      "SOPHIE"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273e9c0c7255ac40aa40d29bfb3"
+  },
+  {
+    "played_at": "2026-12-21T19:00:07.689Z",
+    "track_id": "0whmIaItqkT8e5PVuPyhvT",
+    "track_name": "Perfect (Exceeder)",
+    "artists": [
+      "Mason",
+      "Princess Superstar"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27356f172b6281ca7791cf0993c"
+  },
+  {
+    "played_at": "2026-12-21T19:03:34.590Z",
+    "track_id": "6LJYBq1h5GElQO4sKFdRA9",
+    "track_name": "serena joy",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273aeb1724f09a75effb3879bf8"
+  },
+  {
+    "played_at": "2026-12-21T19:07:18.443Z",
+    "track_id": "4AAmNXKXOo9bIxi1JLzn6h",
+    "track_name": "Bitch I'm Madonna (feat. Nicki Minaj)",
+    "artists": [
+      "Madonna",
+      "Nicki Minaj"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273852e2422fee09595e14b2463"
+  },
+  {
+    "played_at": "2026-12-21T19:15:34.417Z",
+    "track_id": "3LmlegS3av5opwiIMVDbgI",
+    "track_name": "Liquorice",
+    "artists": [
+      "Azealia Banks"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2734c17473b5cdeed952815289f"
   }
 ]
