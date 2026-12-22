@@ -1,29 +1,29 @@
 {
-  "week_start": "2026-12-14T20:30:32.536Z",
-  "week_end": "2026-12-21T20:30:32.536Z",
-  "total_plays": 120,
+  "week_start": "2026-12-15T04:39:34.024Z",
+  "week_end": "2026-12-22T04:39:34.024Z",
+  "total_plays": 110,
   "top_track": {
     "name": "Me Against the Music (feat. Madonna) - LP Version / Video Mix",
     "artists": [
       "Britney Spears",
       "Madonna"
     ],
-    "play_count": 4,
+    "play_count": 3,
     "album_art": "https://i.scdn.co/image/ab67616d0000b273efc6988972cb04105f002cd4"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 30
+      "count": 28
     },
     {
       "name": "Olivia Rodrigo",
-      "count": 10
+      "count": 7
     },
     {
       "name": "Ariana Grande",
       "count": 6
     }
   ],
-  "updated_at": "2026-12-21T20:30:32.537Z"
+  "updated_at": "2026-12-22T04:39:34.025Z"
 }
