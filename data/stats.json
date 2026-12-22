@@ -1,29 +1,28 @@
 {
-  "week_start": "2026-12-15T15:22:07.721Z",
-  "week_end": "2026-12-22T15:22:07.721Z",
-  "total_plays": 110,
+  "week_start": "2026-12-15T21:08:25.927Z",
+  "week_end": "2026-12-22T21:08:25.927Z",
+  "total_plays": 71,
   "top_track": {
-    "name": "Me Against the Music (feat. Madonna) - LP Version / Video Mix",
+    "name": "cigarette smoke - live from The Unraveled Tour",
     "artists": [
-      "Britney Spears",
-      "Madonna"
+      "Olivia Rodrigo"
     ],
     "play_count": 3,
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273efc6988972cb04105f002cd4"
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ab425098cbb893b6b7e9389"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 28
+      "count": 19
     },
     {
       "name": "Olivia Rodrigo",
       "count": 7
     },
     {
-      "name": "Ariana Grande",
-      "count": 6
+      "name": "Britney Spears",
+      "count": 3
     }
   ],
-  "updated_at": "2026-12-22T15:22:07.722Z"
+  "updated_at": "2026-12-22T21:08:25.928Z"
 }
