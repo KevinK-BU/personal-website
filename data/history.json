@@ -1,23 +1,5 @@
 [
   {
-    "played_at": "2026-11-18T21:57:17.165Z",
-    "track_id": "4XYCWx98N3h7Y4FtDFmpd5",
-    "track_name": "purple",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
-  },
-  {
-    "played_at": "2026-11-18T21:58:43.979Z",
-    "track_id": "3vkCueOmm7xQDoJ17W1Pm3",
-    "track_name": "My Love Mine All Mine",
-    "artists": [
-      "Mitski"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27334f21d3047d85440dfa37f10"
-  },
-  {
     "played_at": "2026-11-19T00:45:49.004Z",
     "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
     "track_name": "Dying for You",
@@ -6770,6 +6752,15 @@
       "Azealia Banks"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b2734c17473b5cdeed952815289f"
+  },
+  {
+    "played_at": "2026-12-21T19:17:36.076Z",
+    "track_id": "5Fdj0DtH4ZhymltyN5xEv2",
+    "track_name": "Camera",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
   },
   {
     "played_at": "2026-12-23T04:44:49.151Z",

@@ -1,19 +1,19 @@
 {
-  "week_start": "2026-12-16T18:20:08.769Z",
-  "week_end": "2026-12-23T18:20:08.769Z",
+  "week_start": "2026-12-16T23:53:28.662Z",
+  "week_end": "2026-12-23T23:53:28.662Z",
   "total_plays": 81,
   "top_track": {
-    "name": "Fernando",
+    "name": "You Spin Me Round (Like a Record)",
     "artists": [
-      "ABBA"
+      "Dead Or Alive"
     ],
     "play_count": 2,
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0"
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273bd0c47e4cfb4ee327e53bc73"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Olivia Rodrigo",
@@ -24,5 +24,5 @@
       "count": 4
     }
   ],
-  "updated_at": "2026-12-23T18:20:08.769Z"
+  "updated_at": "2026-12-23T23:53:28.663Z"
 }
