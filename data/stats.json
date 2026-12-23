@@ -1,28 +1,28 @@
 {
-  "week_start": "2026-12-16T03:51:36.260Z",
-  "week_end": "2026-12-23T03:51:36.260Z",
-  "total_plays": 70,
+  "week_start": "2026-12-16T11:00:58.651Z",
+  "week_end": "2026-12-23T11:00:58.651Z",
+  "total_plays": 81,
   "top_track": {
-    "name": "cigarette smoke - live from The Unraveled Tour",
+    "name": "Fernando",
     "artists": [
-      "Olivia Rodrigo"
+      "ABBA"
     ],
-    "play_count": 3,
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2734ab425098cbb893b6b7e9389"
+    "play_count": 2,
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 19
+      "count": 21
     },
     {
       "name": "Olivia Rodrigo",
-      "count": 7
+      "count": 4
     },
     {
-      "name": "Lady Gaga",
-      "count": 3
+      "name": "Beyoncé",
+      "count": 4
     }
   ],
-  "updated_at": "2026-12-23T03:51:36.261Z"
+  "updated_at": "2026-12-23T11:00:58.652Z"
 }
