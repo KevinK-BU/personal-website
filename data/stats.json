@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-12-17T11:01:15.145Z",
-  "week_end": "2026-12-24T11:01:15.145Z",
-  "total_plays": 99,
+  "week_start": "2026-12-17T17:59:37.834Z",
+  "week_end": "2026-12-24T17:59:37.834Z",
+  "total_plays": 87,
   "top_track": {
     "name": "BbY WOW",
     "artists": [
@@ -15,7 +15,7 @@
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 22
+      "count": 16
     },
     {
       "name": "Beyoncé",
@@ -26,5 +26,5 @@
       "count": 6
     }
   ],
-  "updated_at": "2026-12-24T11:01:15.146Z"
+  "updated_at": "2026-12-24T17:59:37.835Z"
 }
