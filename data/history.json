@@ -1,23 +1,5 @@
 [
   {
-    "played_at": "2026-11-19T00:45:49.004Z",
-    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
-    "track_name": "Dying for You",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
-  },
-  {
-    "played_at": "2026-11-19T00:46:45.389Z",
-    "track_id": "0CySZwyRJ0vyUqtSjM9i2k",
-    "track_name": "Club classics",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59"
-  },
-  {
     "played_at": "2026-11-19T07:11:01.203Z",
     "track_id": "7rIovIsXE6kMn629b7kDig",
     "track_name": "I Will Survive",
@@ -6887,5 +6869,23 @@
       "Beyoncé"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b27369a3c061676c2020adfe8315"
+  },
+  {
+    "played_at": "2026-12-23T05:35:07.105Z",
+    "track_id": "7ucEkWU0SVy0XFdfXESgfY",
+    "track_name": "LOS PITS",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2732ea1f035463d11e1fc3b193d"
+  },
+  {
+    "played_at": "2026-12-24T03:54:48.716Z",
+    "track_id": "4wu4cxboxoURK9ICEMA0jf",
+    "track_name": "hey boyyy",
+    "artists": [
+      "Slayyyter"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b"
   }
 ]
