@@ -1,14 +1,5 @@
 [
   {
-    "played_at": "2026-11-19T07:11:01.203Z",
-    "track_id": "7rIovIsXE6kMn629b7kDig",
-    "track_name": "I Will Survive",
-    "artists": [
-      "Gloria Gaynor"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2732a1049b6d0d2b4c3c0abe7a8"
-  },
-  {
     "played_at": "2026-11-19T17:59:58.307Z",
     "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
     "track_name": "Dying for You",
@@ -6887,5 +6878,251 @@
       "Slayyyter"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b"
+  },
+  {
+    "played_at": "2026-12-24T03:57:14.050Z",
+    "track_id": "5QHdBMFvD4ow4ePzZRNZQB",
+    "track_name": "Boys",
+    "artists": [
+      "ADÉLA"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273ac9d5d5263e9f03802d6864c"
+  },
+  {
+    "played_at": "2026-12-24T03:59:52.007Z",
+    "track_id": "7C7vnAW3L8ahsOGsZKY6EP",
+    "track_name": "KGB",
+    "artists": [
+      "ADÉLA"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273bca255ede660b4470b4c50e2"
+  },
+  {
+    "played_at": "2026-12-24T04:03:07.955Z",
+    "track_id": "5ycn8M0WNGedabDuaH9mQT",
+    "track_name": "Labios Mordidos (with KAROL G)",
+    "artists": [
+      "Kali Uchis",
+      "KAROL G"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273b968625b03ec59b30b48e9c3"
+  },
+  {
+    "played_at": "2026-12-24T04:10:00.548Z",
+    "track_id": "7mS8RbJji2UZAaguRGsOCH",
+    "track_name": "Me Against the Music (feat. Madonna) - LP Version / Video Mix",
+    "artists": [
+      "Britney Spears",
+      "Madonna"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273efc6988972cb04105f002cd4"
+  },
+  {
+    "played_at": "2026-12-24T04:14:35.075Z",
+    "track_id": "2Km5bhOuAWctboSc7w6Lur",
+    "track_name": "Sugar Water Cyanide",
+    "artists": [
+      "Rebecca Black"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2731b0ebd92e279013e2a37ae1c"
+  },
+  {
+    "played_at": "2026-12-24T04:18:01.335Z",
+    "track_id": "7gVySbpbdqvIBDbkCbYKFU",
+    "track_name": "Lipgloss x tears - Live",
+    "artists": [
+      "itzice",
+      "micheff",
+      "k1n1ch"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2730cba8642dbcf55d6f5b06966"
+  },
+  {
+    "played_at": "2026-12-24T04:22:50.359Z",
+    "track_id": "4DByEumlGTZKSzuVEZ35eo",
+    "track_name": "PURE/HONEY",
+    "artists": [
+      "Beyoncé"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27369a3c061676c2020adfe8315"
+  },
+  {
+    "played_at": "2026-12-24T04:26:59.097Z",
+    "track_id": "56xHMIfQPoe0prrSi3BGhf",
+    "track_name": "Can’t Catch Me Now - from The Hunger Games: The Ballad of Songbirds & Snakes",
+    "artists": [
+      "Olivia Rodrigo"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27303048c76bec2bdfa92703a5a"
+  },
+  {
+    "played_at": "2026-12-24T04:29:22.987Z",
+    "track_id": "3WOhcATHxK2SLNeP5W3v1v",
+    "track_name": "Guess featuring billie eilish",
+    "artists": [
+      "Charli xcx",
+      "Billie Eilish"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27383730a51081258e1358e9edc"
+  },
+  {
+    "played_at": "2026-12-24T04:35:45.867Z",
+    "track_id": "3h5T5JypYU7huFiVYhv1dr",
+    "track_name": "BbY WOW",
+    "artists": [
+      "KAROL G",
+      "Judeline",
+      "rusowsky"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368"
+  },
+  {
+    "played_at": "2026-12-24T04:38:59.849Z",
+    "track_id": "2P5yIMu2DNeMXTyOANKS6k",
+    "track_name": "Nobody",
+    "artists": [
+      "Mitski"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273c428f67b4a9b7e1114dfc117"
+  },
+  {
+    "played_at": "2026-12-24T04:41:25.503Z",
+    "track_id": "3ly60iOVqcsdtlMhQ8FcE1",
+    "track_name": "AMEN",
+    "artists": [
+      "Beyoncé"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273208e593c3565dae1295b5a26"
+  },
+  {
+    "played_at": "2026-12-24T04:45:04.341Z",
+    "track_id": "1qZuf7zgRHKgfSijGm2CTy",
+    "track_name": "Femmebot (feat. Dorian Electra and Mykki Blanco)",
+    "artists": [
+      "Charli xcx",
+      "Dorian Electra",
+      "Mykki Blanco"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273da30209ea35caf1d46931818"
+  },
+  {
+    "played_at": "2026-12-24T04:47:46.352Z",
+    "track_id": "33Wh5qaiRVWuVIDnGGNlHh",
+    "track_name": "No Comma",
+    "artists": [
+      "Slayyyter"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2738e55d9e420d58f84bbdcfa91"
+  },
+  {
+    "played_at": "2026-12-24T04:50:14.608Z",
+    "track_id": "7qdFz1dTJqgdVe6NA4F4DP",
+    "track_name": "Beef FloMix",
+    "artists": [
+      "Flo Milli"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273dda9b4c261703fa8575f73bd"
+  },
+  {
+    "played_at": "2026-12-24T04:52:15.366Z",
+    "track_id": "2oWgDaFCRV6X1zXDHrbZeW",
+    "track_name": "20210215 Ball For The Coach",
+    "artists": [
+      "Mac DeMarco"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27340461e96808378ae2787a7e4"
+  },
+  {
+    "played_at": "2026-12-24T04:54:57.995Z",
+    "track_id": "3Vxc7fLBmG8vNk6G6Va9Nz",
+    "track_name": "Crazy",
+    "artists": [
+      "Patsy Cline",
+      "The Jordanaires"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2731cbe12ef2db07031c4d822c0"
+  },
+  {
+    "played_at": "2026-12-24T04:57:08.093Z",
+    "track_id": "5K9tfeoiztw94dyWzF39jq",
+    "track_name": "moment",
+    "artists": [
+      "Vierre Cloud"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273624db3b4894e5a32e3c0206a"
+  },
+  {
+    "played_at": "2026-12-24T05:00:43.661Z",
+    "track_id": "7gaA3wERFkFkgivjwbSvkG",
+    "track_name": "yes, and?",
+    "artists": [
+      "Ariana Grande"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2736b0b6e20fdb1ee07de7e92d6"
+  },
+  {
+    "played_at": "2026-12-24T05:03:57.667Z",
+    "track_id": "4fwJzG3arwvfC1ZbRdracJ",
+    "track_name": "Flo Jackson",
+    "artists": [
+      "Flo Milli"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27343399616dd0a4a8b79d6d8c3"
+  },
+  {
+    "played_at": "2026-12-24T05:06:07.988Z",
+    "track_id": "4gzzKqbaLeOIWTPG80UfXb",
+    "track_name": "360 featuring robyn & yung lean",
+    "artists": [
+      "Charli xcx",
+      "Robyn",
+      "Yung Lean"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
+  },
+  {
+    "played_at": "2026-12-24T05:10:00.257Z",
+    "track_id": "7ro0hRteUMfnOioTFI5TG1",
+    "track_name": "WHERE SHE GOES",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273ab5c9cd818ad6ed3e9b79cd1"
+  },
+  {
+    "played_at": "2026-12-24T05:13:34.736Z",
+    "track_id": "6dBUzqjtbnIa1TwYbyw5CM",
+    "track_name": "Lovers Rock",
+    "artists": [
+      "TV Girl"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273e1bc1af856b42dd7fdba9f84"
+  },
+  {
+    "played_at": "2026-12-24T05:16:47.257Z",
+    "track_id": "4Jc7252S1P99DjQ1lNGEOc",
+    "track_name": "CYBERTRUCK",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2732ea1f035463d11e1fc3b193d"
+  },
+  {
+    "played_at": "2026-12-24T05:19:19.193Z",
+    "track_id": "56v8WEnGzLByGsDAXDiv4d",
+    "track_name": "ETA",
+    "artists": [
+      "NewJeans"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2730744690248ef3ba7b776ea7b"
+  },
+  {
+    "played_at": "2026-12-24T05:21:52.243Z",
+    "track_id": "0Q9kIg9o8w1XKepXWmDUmT",
+    "track_name": "New York",
+    "artists": [
+      "Addison Rae"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273089511953028cbfeb095c593"
   }
 ]

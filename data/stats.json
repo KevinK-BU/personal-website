@@ -1,28 +1,30 @@
 {
-  "week_start": "2026-12-17T03:55:05.044Z",
-  "week_end": "2026-12-24T03:55:05.044Z",
-  "total_plays": 75,
+  "week_start": "2026-12-17T11:01:15.145Z",
+  "week_end": "2026-12-24T11:01:15.145Z",
+  "total_plays": 99,
   "top_track": {
-    "name": "Dying for You",
+    "name": "BbY WOW",
     "artists": [
-      "Charli xcx"
+      "KAROL G",
+      "Judeline",
+      "rusowsky"
     ],
-    "play_count": 2,
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+    "play_count": 3,
+    "album_art": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 19
+      "count": 22
     },
     {
       "name": "Beyoncé",
-      "count": 4
+      "count": 6
     },
     {
-      "name": "Slayyyter",
-      "count": 4
+      "name": "Bad Bunny",
+      "count": 6
     }
   ],
-  "updated_at": "2026-12-24T03:55:05.044Z"
+  "updated_at": "2026-12-24T11:01:15.146Z"
 }
