@@ -1,233 +1,5 @@
 [
   {
-    "played_at": "2026-11-19T17:59:58.307Z",
-    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
-    "track_name": "Dying for You",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
-  },
-  {
-    "played_at": "2026-11-19T18:10:56.074Z",
-    "track_id": "0CySZwyRJ0vyUqtSjM9i2k",
-    "track_name": "Club classics",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59"
-  },
-  {
-    "played_at": "2026-11-19T18:13:31.174Z",
-    "track_id": "5xyaPwLmgoyGlDDu2H0Uix",
-    "track_name": "365 featuring shygirl",
-    "artists": [
-      "Charli xcx",
-      "Shygirl"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
-  },
-  {
-    "played_at": "2026-11-19T18:17:37.273Z",
-    "track_id": "5hyq3LBlCfjRQAFkdQwe8o",
-    "track_name": "Vroom Vroom",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-11-19T18:19:34.656Z",
-    "track_id": "5Fdj0DtH4ZhymltyN5xEv2",
-    "track_name": "Camera",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-11-19T18:21:05.508Z",
-    "track_id": "0N7tCm0qrH7JFmDfwkRfRI",
-    "track_name": "Yeah",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-11-19T18:23:17.013Z",
-    "track_id": "0xzBmAsCfu3AzX1W0GYtMJ",
-    "track_name": "Guess",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273fa1fb2582857abf6fbc01248"
-  },
-  {
-    "played_at": "2026-11-19T18:25:18.965Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-11-19T18:27:03.852Z",
-    "track_id": "3V0PgcsUMlAGXwCD0084pY",
-    "track_name": "pink diamond",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735b8ef3c9b30d307df5245bfa"
-  },
-  {
-    "played_at": "2026-11-19T18:33:53.356Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-11-19T18:40:26.763Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-11-19T18:41:22.563Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-11-19T18:52:46.306Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-11-19T18:54:16.188Z",
-    "track_id": "0qY84Aa0tT2okICVVrvhQU",
-    "track_name": "Plakiti",
-    "artists": [
-      "Dj Scuff"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27341c6d7eb381b28a0085252b2"
-  },
-  {
-    "played_at": "2026-11-19T18:55:34.537Z",
-    "track_id": "0qY84Aa0tT2okICVVrvhQU",
-    "track_name": "Plakiti",
-    "artists": [
-      "Dj Scuff"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27341c6d7eb381b28a0085252b2"
-  },
-  {
-    "played_at": "2026-11-19T18:57:26.982Z",
-    "track_id": "0qY84Aa0tT2okICVVrvhQU",
-    "track_name": "Plakiti",
-    "artists": [
-      "Dj Scuff"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27341c6d7eb381b28a0085252b2"
-  },
-  {
-    "played_at": "2026-11-19T18:57:50.246Z",
-    "track_id": "0qY84Aa0tT2okICVVrvhQU",
-    "track_name": "Plakiti",
-    "artists": [
-      "Dj Scuff"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27341c6d7eb381b28a0085252b2"
-  },
-  {
-    "played_at": "2026-11-19T18:58:49.577Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-11-19T20:16:02.651Z",
-    "track_id": "5Fdj0DtH4ZhymltyN5xEv2",
-    "track_name": "Camera",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-11-19T20:22:42.432Z",
-    "track_id": "4XYCWx98N3h7Y4FtDFmpd5",
-    "track_name": "purple",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46"
-  },
-  {
-    "played_at": "2026-11-19T20:28:14.334Z",
-    "track_id": "4EoJ151oQ5jY48z4RhSE96",
-    "track_name": "the cure",
-    "artists": [
-      "Olivia Rodrigo"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27379e480cbab8c7b86d277841a"
-  },
-  {
-    "played_at": "2026-11-19T20:35:17.968Z",
-    "track_id": "1BPpJdD11gsDQno045HBz0",
-    "track_name": "No One Lasts Forever featuring David Cronenberg",
-    "artists": [
-      "Charli xcx",
-      "David Cronenberg"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-11-19T20:41:23.328Z",
-    "track_id": "1gZ7i4qxXkHZb1r6eioaAP",
-    "track_name": "Don't Cha",
-    "artists": [
-      "The Pussycat Dolls",
-      "Busta Rhymes"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738cc44129c3b11adec74058d6"
-  },
-  {
-    "played_at": "2026-11-19T20:49:40.532Z",
-    "track_id": "59RSrxkSKSixEWBAIvE5Wa",
-    "track_name": "Starships",
-    "artists": [
-      "Nicki Minaj"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2734f0aae4e435a794e0e24d115"
-  },
-  {
-    "played_at": "2026-11-19T20:57:16.802Z",
-    "track_id": "4oy98QoABnGKpvapDkI525",
-    "track_name": "Turning Tables",
-    "artists": [
-      "Adele"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2737e7e5dd9d1ab19fcded8a17f"
-  },
-  {
     "played_at": "2026-11-20T02:19:26.712Z",
     "track_id": "3FZoov0ORtnr8TznSNI1y2",
     "track_name": "brand new chanel$",
@@ -7124,5 +6896,86 @@
       "Addison Rae"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b273089511953028cbfeb095c593"
+  },
+  {
+    "played_at": "2026-12-24T05:25:38.058Z",
+    "track_id": "6Y4rniIxibegzsg8cdWAWV",
+    "track_name": "BODYGUARD",
+    "artists": [
+      "Beyoncé"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273208e593c3565dae1295b5a26"
+  },
+  {
+    "played_at": "2026-12-24T23:01:42.875Z",
+    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
+    "track_name": "Dying for You",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+  },
+  {
+    "played_at": "2026-12-24T23:01:51.387Z",
+    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
+    "track_name": "Dying for You",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+  },
+  {
+    "played_at": "2026-12-24T23:02:06.039Z",
+    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
+    "track_name": "Dying for You",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+  },
+  {
+    "played_at": "2026-12-24T23:02:16.629Z",
+    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
+    "track_name": "Dying for You",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+  },
+  {
+    "played_at": "2026-12-24T23:02:20.422Z",
+    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
+    "track_name": "Dying for You",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+  },
+  {
+    "played_at": "2026-12-24T23:02:30.567Z",
+    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
+    "track_name": "Dying for You",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+  },
+  {
+    "played_at": "2026-12-24T23:02:46.721Z",
+    "track_id": "3z5fPVImx59TSttFEDZbFJ",
+    "track_name": "Meet Her at the Loveparade - Radio Edit",
+    "artists": [
+      "Da Hool"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2731fac67a8afb56f7a42d24dcd"
+  },
+  {
+    "played_at": "2026-12-24T23:03:02.883Z",
+    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
+    "track_name": "Trophy",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
   }
 ]
