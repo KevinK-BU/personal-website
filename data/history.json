@@ -1,60 +1,5 @@
 [
   {
-    "played_at": "2026-11-20T02:19:26.712Z",
-    "track_id": "3FZoov0ORtnr8TznSNI1y2",
-    "track_name": "brand new chanel$",
-    "artists": [
-      "Slayyyter"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733103722365f06b955e03d7a8"
-  },
-  {
-    "played_at": "2026-11-20T02:23:03.014Z",
-    "track_id": "6vN1m5odSN3tIFmcR6Y73v",
-    "track_name": "Headlock - 20th Anniversary Remaster",
-    "artists": [
-      "Imogen Heap"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273c8cb2bce57487ea8e70b0727"
-  },
-  {
-    "played_at": "2026-11-20T02:26:58.313Z",
-    "track_id": "0UV5zxRMz6AO4ZwUOZNIKI",
-    "track_name": "Where'd All the Time Go?",
-    "artists": [
-      "Dr. Dog"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2730478062bc04df0947d232fcb"
-  },
-  {
-    "played_at": "2026-11-20T02:30:15.302Z",
-    "track_id": "4g6L1ng6OP24fgTRnK7E6W",
-    "track_name": "I’m Afraid",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273238e2ff91714a8db91b8a64d"
-  },
-  {
-    "played_at": "2026-11-20T02:35:28.945Z",
-    "track_id": "5xyaPwLmgoyGlDDu2H0Uix",
-    "track_name": "365 featuring shygirl",
-    "artists": [
-      "Charli xcx",
-      "Shygirl"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
-  },
-  {
-    "played_at": "2026-11-20T02:36:28.974Z",
-    "track_id": "5hyq3LBlCfjRQAFkdQwe8o",
-    "track_name": "Vroom Vroom",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
     "played_at": "2026-11-20T17:20:46.560Z",
     "track_id": "6gR9K14ED3UuhVIu4t9LTk",
     "track_name": "Ran Out",
@@ -6977,5 +6922,14 @@
       "Charli xcx"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
+  },
+  {
+    "played_at": "2026-12-25T03:29:52.076Z",
+    "track_id": "3V0PgcsUMlAGXwCD0084pY",
+    "track_name": "pink diamond",
+    "artists": [
+      "Charli xcx"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2735b8ef3c9b30d307df5245bfa"
   }
 ]
