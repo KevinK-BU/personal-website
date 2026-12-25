@@ -1,41 +1,5 @@
 [
   {
-    "played_at": "2026-11-20T20:54:54.996Z",
-    "track_id": "3FZoov0ORtnr8TznSNI1y2",
-    "track_name": "brand new chanel$",
-    "artists": [
-      "Slayyyter"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733103722365f06b955e03d7a8"
-  },
-  {
-    "played_at": "2026-11-20T20:57:53.286Z",
-    "track_id": "0T3sHoiR3t9HtwbIOgTI7J",
-    "track_name": "Dying for You",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
-  },
-  {
-    "played_at": "2026-11-20T21:22:13.145Z",
-    "track_id": "0CySZwyRJ0vyUqtSjM9i2k",
-    "track_name": "Club classics",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59"
-  },
-  {
-    "played_at": "2026-11-20T21:23:26.595Z",
-    "track_id": "6LMdNshhDtSq5pUSlPjTsE",
-    "track_name": "crank 2",
-    "artists": [
-      "Slayyyter"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733f1b3ae41c6946ad1f98902f"
-  },
-  {
     "played_at": "2026-11-21T08:57:32.182Z",
     "track_id": "6vKntll4bBYtAROxpCTxM6",
     "track_name": "Meet Her At The Love Parade",
@@ -6970,6 +6934,15 @@
       "Bad Bunny"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411"
+  },
+  {
+    "played_at": "2026-12-25T04:56:31.446Z",
+    "track_id": "5qzLdvRViHUrRNdkpakG7C",
+    "track_name": "BATICANO",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2732ea1f035463d11e1fc3b193d"
   },
   {
     "played_at": "2026-12-25T05:12:35.947Z",
