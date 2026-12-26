@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-12-18T23:36:40.683Z",
-  "week_end": "2026-12-25T23:36:40.683Z",
-  "total_plays": 78,
+  "week_start": "2026-12-19T03:38:39.287Z",
+  "week_end": "2026-12-26T03:38:39.287Z",
+  "total_plays": 76,
   "top_track": {
     "name": "Dying for You",
     "artists": [
@@ -17,12 +17,12 @@
     },
     {
       "name": "Bad Bunny",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Beyoncé",
       "count": 5
     }
   ],
-  "updated_at": "2026-12-25T23:36:40.684Z"
+  "updated_at": "2026-12-26T03:38:39.287Z"
 }
