@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-12-22T00:19:58.004Z",
-  "week_end": "2026-12-29T00:19:58.004Z",
-  "total_plays": 79,
+  "week_start": "2026-12-22T11:47:59.166Z",
+  "week_end": "2026-12-29T11:47:59.166Z",
+  "total_plays": 81,
   "top_track": {
     "name": "Dying for You",
     "artists": [
@@ -13,7 +13,7 @@
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 24
+      "count": 26
     },
     {
       "name": "Bad Bunny",
@@ -24,5 +24,5 @@
       "count": 5
     }
   ],
-  "updated_at": "2026-12-29T00:19:58.005Z"
+  "updated_at": "2026-12-29T11:47:59.167Z"
 }
