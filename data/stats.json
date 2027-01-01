@@ -1,28 +1,28 @@
 {
-  "week_start": "2026-12-25T00:59:45.036Z",
-  "week_end": "2027-01-01T00:59:45.036Z",
-  "total_plays": 44,
+  "week_start": "2026-12-25T11:56:05.537Z",
+  "week_end": "2027-01-01T11:56:05.537Z",
+  "total_plays": 38,
   "top_track": {
-    "name": "Dying for You",
+    "name": "Stars",
     "artists": [
-      "Charli xcx"
+      "PinkPantheress"
     ],
-    "play_count": 4,
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735048960108f204f627b294b4"
+    "play_count": 3,
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2732a6a5bd7ec690d91a384245d"
   },
   "top_artists": [
     {
       "name": "Charli xcx",
-      "count": 14
-    },
-    {
-      "name": "Bad Bunny",
-      "count": 4
+      "count": 10
     },
     {
       "name": "PinkPantheress",
       "count": 3
+    },
+    {
+      "name": "Donna Summer",
+      "count": 3
     }
   ],
-  "updated_at": "2027-01-01T00:59:45.037Z"
+  "updated_at": "2027-01-01T11:56:05.538Z"
 }
