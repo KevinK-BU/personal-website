@@ -1,134 +1,5 @@
 [
   {
-    "played_at": "2026-11-26T19:12:07.204Z",
-    "track_id": "3V0PgcsUMlAGXwCD0084pY",
-    "track_name": "pink diamond",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735b8ef3c9b30d307df5245bfa"
-  },
-  {
-    "played_at": "2026-11-26T19:14:29.916Z",
-    "track_id": "2zbtUOuh8lREqhg8JCRrhs",
-    "track_name": "Club classics featuring bb trickz",
-    "artists": [
-      "Charli xcx",
-      "Bb trickz"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
-  },
-  {
-    "played_at": "2026-11-26T19:15:54.407Z",
-    "track_id": "2zbtUOuh8lREqhg8JCRrhs",
-    "track_name": "Club classics featuring bb trickz",
-    "artists": [
-      "Charli xcx",
-      "Bb trickz"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
-  },
-  {
-    "played_at": "2026-11-26T19:17:08.149Z",
-    "track_id": "5iJfzXKvQXlYOBtEQhEmpA",
-    "track_name": "Tokyo Drift (Fast & Furious) - From \"The Fast And The Furious: Tokyo Drift\" Soundtrack",
-    "artists": [
-      "Teriyaki Boyz"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2733892a55b29583746e1b4cd48"
-  },
-  {
-    "played_at": "2026-11-26T19:28:35.193Z",
-    "track_id": "3z5fPVImx59TSttFEDZbFJ",
-    "track_name": "Meet Her at the Loveparade - Radio Edit",
-    "artists": [
-      "Da Hool"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2731fac67a8afb56f7a42d24dcd"
-  },
-  {
-    "played_at": "2026-11-26T19:29:17.894Z",
-    "track_id": "2Km5bhOuAWctboSc7w6Lur",
-    "track_name": "Sugar Water Cyanide",
-    "artists": [
-      "Rebecca Black"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2731b0ebd92e279013e2a37ae1c"
-  },
-  {
-    "played_at": "2026-11-26T19:29:35.493Z",
-    "track_id": "2Km5bhOuAWctboSc7w6Lur",
-    "track_name": "Sugar Water Cyanide",
-    "artists": [
-      "Rebecca Black"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2731b0ebd92e279013e2a37ae1c"
-  },
-  {
-    "played_at": "2026-11-26T19:30:04.990Z",
-    "track_id": "2Km5bhOuAWctboSc7w6Lur",
-    "track_name": "Sugar Water Cyanide",
-    "artists": [
-      "Rebecca Black"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2731b0ebd92e279013e2a37ae1c"
-  },
-  {
-    "played_at": "2026-11-26T19:30:43.798Z",
-    "track_id": "2Km5bhOuAWctboSc7w6Lur",
-    "track_name": "Sugar Water Cyanide",
-    "artists": [
-      "Rebecca Black"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2731b0ebd92e279013e2a37ae1c"
-  },
-  {
-    "played_at": "2026-11-26T19:31:13.592Z",
-    "track_id": "2Km5bhOuAWctboSc7w6Lur",
-    "track_name": "Sugar Water Cyanide",
-    "artists": [
-      "Rebecca Black"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2731b0ebd92e279013e2a37ae1c"
-  },
-  {
-    "played_at": "2026-11-26T19:31:51.791Z",
-    "track_id": "3NxXZVLBdHsNMOaTvBaF3b",
-    "track_name": "Hootie Frutti",
-    "artists": [
-      "KATSEYE"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273afd4b9af9abd97c746ba6d74"
-  },
-  {
-    "played_at": "2026-11-26T19:32:13.396Z",
-    "track_id": "3LcH7UHXAstKd0qUDdlRQa",
-    "track_name": "Trophy",
-    "artists": [
-      "Charli xcx"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273be3d4a410e269695fb181e87"
-  },
-  {
-    "played_at": "2026-11-26T19:32:48.394Z",
-    "track_id": "3z5fPVImx59TSttFEDZbFJ",
-    "track_name": "Meet Her at the Loveparade - Radio Edit",
-    "artists": [
-      "Da Hool"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2731fac67a8afb56f7a42d24dcd"
-  },
-  {
-    "played_at": "2026-11-26T19:33:42.798Z",
-    "track_id": "0IsIY8pfu1yaGkPUD7pkDx",
-    "track_name": "Guess featuring billie eilish",
-    "artists": [
-      "Charli xcx",
-      "Billie Eilish"
-    ],
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2738ac99f88ebc09b1f1637dc00"
-  },
-  {
     "played_at": "2026-11-27T02:18:16.536Z",
     "track_id": "0JiY190vktuhSGN6aqJdrt",
     "track_name": "So What",
@@ -6226,5 +6097,25 @@
       "The Supremes"
     ],
     "album_art": "https://i.scdn.co/image/ab67616d0000b273f784c1334630d76b06a0d1b3"
+  },
+  {
+    "played_at": "2026-12-31T00:57:35.260Z",
+    "track_id": "6mHIYI9coRzaIlqE6rPNN5",
+    "track_name": "Thootie (feat. Tokischa)",
+    "artists": [
+      "Ice Spice",
+      "Tokischa"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273a1b2905dc8bdc31ea21c5116"
+  },
+  {
+    "played_at": "2026-12-31T21:00:17.680Z",
+    "track_id": "7mS8RbJji2UZAaguRGsOCH",
+    "track_name": "Me Against the Music (feat. Madonna) - LP Version / Video Mix",
+    "artists": [
+      "Britney Spears",
+      "Madonna"
+    ],
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273efc6988972cb04105f002cd4"
   }
 ]
