@@ -1,7 +1,7 @@
 {
-  "week_start": "2026-12-25T19:14:27.574Z",
-  "week_end": "2027-01-01T19:14:27.574Z",
-  "total_plays": 38,
+  "week_start": "2026-12-26T00:57:49.157Z",
+  "week_end": "2027-01-02T00:57:49.157Z",
+  "total_plays": 37,
   "top_track": {
     "name": "Stars",
     "artists": [
@@ -24,5 +24,5 @@
       "count": 3
     }
   ],
-  "updated_at": "2027-01-01T19:14:27.574Z"
+  "updated_at": "2027-01-02T00:57:49.158Z"
 }
